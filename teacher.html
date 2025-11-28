@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Help Queue - Teacher View</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 600px; margin: 2rem auto; padding: 0 1rem; }
+    h1 { margin-bottom: 0.5rem; }
+    .last-updated { font-size: 0.9rem; color: #555; margin-bottom: 1rem; }
+    ol { font-size: 1.2rem; padding-left: 1.5rem; }
+    .empty { font-style: italic; color: #777; }
+  </style>
+</head>
+<body>
+  <h1>Help Queue</h1>
+  <div class="last-updated" id="last-updated"></div>
+  <div id="queue-container"></div>
+
+  <script>
+    const API_URL = 'https://script.google.com/macros/s/AKfycbxtbaYtxRLg5IPbt4dPs3MiRxTE4lJnGyRjsts7hO23SVR6ZzHQFeK_wwOQjZxr988k0g/exec';
+
+    async function loadQueue() {
+      try {
+        const res = await fetch(API_URL);
+        if (!res.ok) throw new Error('Network error');
+        const data = await res.json();
+        const queue = data.queue || [];
+        const container = document.getElementById('queue-container');
+
+        if (queue.length === 0) {
+          container.innerHTML = '<p class="empty">No students in the help queue.</p>';
+        } else {
+          const items = queue
+            .map((item, i) => `<li>${item.name}</li>`)
+            .join('');
+          container.innerHTML = `<ol>${items}</ol>`;
+        }
+
+        const now = new Date();
+        document.getElementById('last-updated').textContent =
+          'Last updated: ' + now.toLocaleTimeString();
+      } catch (err) {
+        console.error(err);
+        document.getElementById('queue-container').innerHTML =
+          '<p class="empty">Could not load queue.</p>';
+      }
+    }
+
+    loadQueue();
+    setInterval(loadQueue, 5000); // refresh every 5 seconds
+  </script>
+</body>
+</html>

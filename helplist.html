@@ -26,40 +26,46 @@
   <p class="msg" id="status"></p>
 
   <script>
-    const API_URL = 'https://script.google.com/macros/s/AKfycbxtbaYtxRLg5IPbt4dPs3MiRxTE4lJnGyRjsts7hO23SVR6ZzHQFeK_wwOQjZxr988k0g/exec';
+    const API_URL = 'https://script.google.com/macros/s/AKfycbxbITkOh7z_l1QHdb1tS9XuWqMwRhUSfaY64DnD8PIODOHeR0DiBXdMrFBJqusxZ9F7gw/exec';
 
     function setStatus(text) {
       document.getElementById('status').textContent = text;
     }
 
     async function sendStatus(action) {
-      const nameInput = document.getElementById('name');
-      const name = nameInput.value.trim();
-      if (!name) {
-        setStatus('Please enter your name first.');
-        nameInput.focus();
-        return;
-      }
+  const nameInput = document.getElementById('name');
+  const name = nameInput.value.trim();
+  if (!name) {
+    setStatus('Please enter your name first.');
+    nameInput.focus();
+    return;
+  }
 
-      try {
-        setStatus('Sending...');
-        const res = await fetch(API_URL, {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ name, action })
-        });
-        if (!res.ok) throw new Error('Network error');
-        const data = await res.json();
-        if (action === 'want_help') {
-          setStatus('You are in the help queue 👍');
-        } else {
-          setStatus('You are not in the queue anymore ✅');
-        }
-      } catch (err) {
-        console.error(err);
-        setStatus('Something went wrong. Tell your teacher.');
-      }
+  try {
+    setStatus('Sending...');
+
+    const body = new URLSearchParams();
+    body.append('name', name);
+    body.append('action', action);
+
+    const res = await fetch(API_URL, {
+      method: 'POST',
+      body // no headers -> simple CORS request
+    });
+
+    if (!res.ok) throw new Error('Network error');
+    const data = await res.json();
+
+    if (action === 'want_help') {
+      setStatus('You are in the help queue 👍');
+    } else {
+      setStatus('You are not in the queue anymore ✅');
     }
+  } catch (err) {
+    console.error(err);
+    setStatus('Something went wrong. Tell your teacher.');
+  }
+}
 
     document.getElementById('btn-help').addEventListener('click', () => sendStatus('want_help'));
     document.getElementById('btn-no-help').addEventListener('click', () => sendStatus('no_help'));

@@ -578,9 +578,9 @@
       try {
         const tablesRes = db.exec("SELECT name FROM sqlite_master WHERE type='table' AND name NOT LIKE 'sqlite_%';");
         if (tablesRes.length) {
-const tableNames = tablesRes[0].values
-  .map(row => row[0])
-  .sort((a, b) => String(a).localeCompare(String(b)));
+          const tableNames = tablesRes[0].values
+            .map(row => row[0])
+            .sort((a, b) => String(a).localeCompare(String(b)));
           tableNames.forEach(tnameRaw => {
             const tname = String(tnameRaw);
             words.push({ value: tname, meta: "table" });

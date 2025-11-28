@@ -10,7 +10,9 @@ header.innerHTML = `
     <li class="nav-item mx-3">
       <a class="nav-link" href="webbutveckling.html">Webbutveckling 1</a>
     </li>
- 
+   <li class="nav-item mx-3">
+      <a class="nav-link" href="AI-helplist/helplist.html">Helplist</a>
+    </li>
   </ul>
 </nav>
 `;

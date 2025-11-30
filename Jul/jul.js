@@ -5,146 +5,192 @@ const doorsData = [
     day: 1,
     title: "Fest",
     img: "Images/1-1.jpg",
-    text: "Det hela började våren 2019. Fest på fest. På bilden ser du mig som du aldrig kommer se mig igen. Någon månad senare är vi på fest hos Anna och jag har som plan att kyssa dig innan kvällen är över, men ett smått sammanbrott kommer emellan. Vilken tur att det inte var kört ändå!\nIkväll är jag på julbord, så skicka ett sms när du vill ha mat så beställer jag hem något gott."
+    text: `Det hela började våren 2019. Fest på fest. 
+    På bilden ser du mig som du aldrig kommer se mig igen. 
+    Någon månad senare är vi på fest hos Anna och jag har som plan att kyssa dig innan kvällen är över, 
+    men ett smått sammanbrott kommer emellan. Vilken tur att det inte var kört ändå!
+    
+    Ikväll är jag på julbord, så skicka ett sms när du vill ha mat så beställer jag hem något gott.`,
   },
   {
     day: 2,
-    title: "Du är underbar",
+    title: "En kväll i Täby",
     img: "Images/2-1.png",
-    text: "Idag vill jag bara påminna dig om hur otroligt fin du är, både på insidan och utsidan."
+    text: `En vecka efter Annas fest träffas vi hemma hos dig och kollar på Hereditary. 
+    Jag minns inte så mycket av filmen, men efter filmen får jag äntligen min kyss. 
+    Vad sägs som att kolla på filmen igen ikväll?`,
   },
   {
     day: 3,
-    title: "Mitt val",
+    title: "Inredning",
     img: ["Images/3-1.jpg", "Images/3-2.jpg", "Images/3-3.jpg"],
-    text: "Tredje dagen: om jag fick välja om varje dag, skulle jag fort farande välja dig."
+    text: `Ganska snabbt hjälper du till mig att fixa till min lägenhet i Bergshamra. 
+    På jullovet ska vi fixa till kontoret, tillsammans, vad skoj!`,
   },
   {
     day: 4,
-    title: "Du klarar det",
+    title: "Ängsholmen",
     img: "Images/4-1.jpg",
-    text: "En liten påminnelse: du klarar mer än du tror. Jag hejar alltid på dig."
+    text: `Jag åker till USA i två veckor och saknar dig massor. 
+    När jag kommer hem besöker jag dig på Ängsholmen ett dygn. 
+    När du kommer hem så slår du världsrekord i att sova, 48 timmar i sträck. 
+    Jag lagade smoothiebowl till frukost när du vaknade, det ska du få igen idag.`,
   },
   {
     day: 5,
-    title: "Något extra",
+    title: "Smak",
     img: "Images/5-1.jpg",
-    text: "Idag tycker jag att du är värd något extra, bara för att du är du."
+    text: `Idag tycker jag att du är värd något extra, bara för att du är du.`,
   },
   {
     day: 6,
-    title: "Vardagsmys",
+    title: "Amsterdam",
     img: ["Images/6-1.jpg", "Images/6-2.jpeg", "Images/6-3.jpeg"],
-    text: "Jag älskar våra små vardagsrutiner – de är mitt favoritställe att vara på."
+    text: `Precis innan Cornona stänger ner världen, hinner vi med en weekend i Amsterdam. På sista bilden ser du en frukost som 
+    vi åt där, och som du ska få igen idag.`,
   },
   {
     day: 7,
-    title: "Tack",
+    title: "Roslagsleden",
     img: "Images/7-1.jpg",
-    text: "Du får även trötta dagar att kännas mindre tunga. Tack för det."
+    text: `Vi börjar gå roslagsleden och på vägen stöter vi på läskiga djur.
+    På tal om ingenting så ska du få McDonalds idag efter din konsert.`,
   },
   {
     day: 8,
-    title: "Ditt skratt",
+    title: "Sushi",
     img: "Images/8-1.jpg",
-    text: "Ditt riktiga skratt är bättre än alla skratt-ikoner i telefonen."
+    text: `Vi lagar Sushi för första gången hemma, ikväll ska vi göra det igen.`,
   },
   {
     day: 9,
-    title: "Början",
-    img: ["Images/9-1.jpg", "Images/9-2.jpg", "Images/9-3.jpg", "Images/9-4.jpg"],
-    text: "En dag ska vi se tillbaka på den här tiden och tänka: det där var början på något stort."
+    title: "Hälsoproblem",
+    img: [
+      "Images/9-1.jpg",
+      "Images/9-2.jpg",
+      "Images/9-3.jpg",
+      "Images/9-4.jpg",
+    ],
+    text: `När man är tillsammans med mig så får man höra om massa konstiga hälsoproblem.  Ikväll ska du få en hälsosam massage.`,
   },
   {
     day: 10,
-    title: "Min favorit",
+    title: "Renovering",
     img: "Images/10-1.jpg",
-    text: "Tionde luckan: du är min favoritperson att berätta saker för. Alltid."
+    text: `Såhär snygg kan man se ut när man målar ett kök. Ikväll ska vi fira nobel i Väsby, vad mysigt!`,
   },
   {
     day: 11,
-    title: "Mys",
-    img: ["Images/11-1.jpg", "Images/11-2.jpg", "Images/11-3.jpg", "Images/11-4.jpg", "Images/11-5.jpg"],
-    text: "Om mys var en person, skulle det vara du."
+    title: "Europaresa",
+    img: [
+      "Images/11-1.jpg",
+      "Images/11-2.jpg",
+      "Images/11-3.jpg",
+      "Images/11-4.jpg",
+      "Images/11-5.jpg",
+    ],
+    text: `2022 drar vi ut på en roadtrip i Europa. På sista bilden ser du en av våra frukostar, idag ska du få samma.`,
   },
   {
     day: 12,
-    title: "Halvvägs",
+    title: "Lägenhet",
     img: ["Images/12-1.jpg", "Images/12-2.jpg"],
-    text: "Halvvägs till julafton – men jag är redan helnöjd bara för att jag har dig."
+    text: `I början av 2022 köper vi en lägenhet tillsammans. Vi firade det med att äta på en restaurang uppe i Råsunda.
+    Ikväll ska vi gå dit igen, och sen kolla på nya Knives Out. Och oj vad blond du var där!`,
   },
   {
     day: 13,
-    title: "Lucia",
+    title: "Julgran",
     img: "Images/13-1.jpg",
-    text: "Luciadagen: du är minst lika ljus och fin som alla luciatåg tillsammans."
+    text: `Oj vilken fin gran vi hade 2022. Idag är det Lucia och vi ska fira det med jullunch hos JJ. Och vem vet, vi kanske köper en gran på vägen hem?`,
   },
   {
     day: 14,
-    title: "Du är älskad",
-    img: ["Images/14-1.jpg", "Images/14-2.jpg", "Images/14-3.jpg"],
-    text: "Idag vill jag att du tänker på en sak: du är älskad. Punkt."
+    title: "Scam",
+    img: ["Images/14-1.jpg", "Images/14-2.jpg"],
+    text: `Ordet scam har blivit ett av våra internskämt. Denna flodhäst kan ju ha varit den största scammen nånsin.`,
   },
   {
     day: 15,
-    title: "Framtida vintrar",
+    title: "Romme",
     img: "Images/15-1.jpg",
-    text: "Jag ser fram emot alla framtida vintrar, just för att jag får dela dem med dig."
+    text: `Vi åker till Romme, oj vad skojsigt! Se upp i backen, en Evelina kommer farande!`,
   },
   {
     day: 16,
-    title: "En kram",
-    img: ["Images/16-1.jpg", "Images/16-2.jpg", "Images/16-3.jpg", "Images/16-4.jpg", "Images/16-5.jpg"],
-    text: "Om jag kunde, skulle jag ge dig en kram via den här sidan. Föreställ dig en kram här."
+    title: "Roadtrip i Sverige",
+    img: [
+      "Images/16-1.jpg",
+      "Images/16-2.jpg",
+      "Images/16-3.jpg",
+      "Images/16-4.jpg",
+      "Images/16-5.jpg",
+    ],
+    text: `Roadtrip i Sverige.`,
   },
   {
     day: 17,
-    title: "Lugn",
+    title: "Djur",
     img: ["Images/17-1.jpg", "Images/17-2.jpg", "Images/17-3.jpg"],
-    text: "Du gör mig lugn på ett sätt jag inte visste att jag behövde."
+    text: `Det är inte bara du som är kattig, utan vi har många djur som omger oss.`,
   },
   {
     day: 18,
-    title: "Trygghet & äventyr",
-    img: ["Images/18-1.jpg", "Images/18-2.jpg", "Images/18-3.jpg"],
-    text: "Tänk att en person kan vara både trygghet och äventyr samtidigt. Det är du."
+    title: "Japan",
+    img: [
+      "Images/18-1.jpg",
+      "Images/18-2.jpg",
+      "Images/18-3.jpg",
+      "Images/18-4.jpg",
+      "Images/18-5.jpg",
+      "Images/18-6.jpg",
+      "Images/18-7.jpg",
+    ],
+    text: `2024 åker vi på en amazing resa med våra vänner Felix och Lina. Ikväll ska vi äta Tonkatsu.`,
   },
   {
     day: 19,
-    title: "Finaste presenten",
-    img: ["Images/19-1.jpg", "Images/19-2.jpg", "Images/19-3.jpg", "Images/19-4.jpg"],
-    text: "Snart jul – men du är redan den finaste presenten."
+    title: "JJ",
+    img: ["Images/19-1.jpg", "Images/19-2.jpg"],
+    text: `Vi har två andra fina vänner, JJ.`,
   },
   {
     day: 20,
-    title: "Mer för varje dag",
+    title: "Vidar",
     img: ["Images/20-1.jpg", "Images/20-2.jpg", "Images/20-3.jpg"],
-    text: "Tjugo dagar in, och jag tycker om dig mer för varje dag som går."
+    text: `JJ fick tidigare i år en liten Vidar, gud så gullig. Snart hoppas vi att vi har en egen liten knott.`,
   },
   {
     day: 21,
-    title: "Vinterkvällar",
+    title: "Bammarboda",
     img: ["Images/21-1.jpg", "Images/21-2.jpg"],
-    text: "Vinterkvällar är som bäst när du är med."
+    text: `Ikväll ska vi till Bammarboda och börja julfirandet.`,
   },
   {
     day: 22,
-    title: "Skratt",
-    img: ["Images/22-1.jpg", "Images/22-2.jpg", "Images/22-3.jpg", "Images/22-4.jpg", "Images/22-5.jpg", "Images/22-6.jpg"],
-    text: "Tack för alla gånger du får mig att skratta åt helt orimliga saker."
+    title: "Irland",
+    img: [
+      "Images/22-1.jpg",
+      "Images/22-2.jpg",
+      "Images/22-3.jpg",
+      "Images/22-4.jpg",
+      "Images/22-5.jpg",
+      "Images/22-6.jpg",
+    ],
+    text: `I somras var vi på en oväntat fantastisk resa till Dublin.`,
   },
   {
     day: 23,
-    title: "Alla jular",
+    title: "Darin",
     img: ["Images/23-1.jpg", "Images/23-2.jpg", "Images/23-3.jpg"],
-    text: "Dan före dopparedan – jag längtar efter alla jular vi har framför oss."
+    text: `Sommaren bjöd också på roadtrip och konsert i Göteborg.`,
   },
   {
     day: 24,
-    title: "God jul",
+    title: "Väsby",
     img: "Images/24-1.jpg",
-    text: "God jul. Tack för att du är du, och för att jag får vara med dig. Jag älskar dig."
-  }
+    text: `Julen avslutas traditionsenligt i Väsby.`,
+  },
 ];
 
 // --- BYGG KALENDERN ---------------------------------------
@@ -169,11 +215,11 @@ document.addEventListener("DOMContentLoaded", () => {
     }
     return arr;
   }
-  
+
   const shuffledDoors = seededShuffle(doorsData);
 
   // Skapa luckor från shuffledDoors
-  shuffledDoors.forEach(entry => {
+  shuffledDoors.forEach((entry) => {
     const door = document.createElement("button");
     door.className = "door";
     door.type = "button";
@@ -187,19 +233,21 @@ document.addEventListener("DOMContentLoaded", () => {
       if (!door.disabled) {
         modalDayLabel.textContent = entry.day;
         modalTitle.textContent = entry.title || "En liten hälsning";
-        
+
         // Hantera enkel bild eller flera bilder
         const images = Array.isArray(entry.img) ? entry.img : [entry.img];
         let currentImageIndex = 0;
-        
+
         const updateImage = () => {
           modalImage.src = images[currentImageIndex];
           const imageCounter = document.getElementById("imageCounter");
           const imagePrev = document.getElementById("imagePrev");
           const imageNext = document.getElementById("imageNext");
-          
+
           if (images.length > 1) {
-            imageCounter.textContent = `${currentImageIndex + 1} / ${images.length}`;
+            imageCounter.textContent = `${currentImageIndex + 1} / ${
+              images.length
+            }`;
             imageCounter.style.display = "block";
             imagePrev.style.display = "block";
             imageNext.style.display = "block";
@@ -209,24 +257,25 @@ document.addEventListener("DOMContentLoaded", () => {
             imageNext.style.display = "none";
           }
         };
-        
+
         updateImage();
-        
+
         // Navigation handlers
         const prevHandler = () => {
-          currentImageIndex = (currentImageIndex - 1 + images.length) % images.length;
+          currentImageIndex =
+            (currentImageIndex - 1 + images.length) % images.length;
           updateImage();
         };
         const nextHandler = () => {
           currentImageIndex = (currentImageIndex + 1) % images.length;
           updateImage();
         };
-        
+
         document.getElementById("imagePrev").onclick = prevHandler;
         document.getElementById("imageNext").onclick = nextHandler;
-        
+
         modalBackdrop.classList.add("active");
-        
+
         // Typewriter-effekt för texten
         modalText.textContent = "";
         let charIndex = 0;
@@ -238,7 +287,7 @@ document.addEventListener("DOMContentLoaded", () => {
             clearInterval(typewriterInterval);
           }
         }, 30); // 30ms per bokstav
-        
+
         if (!door.classList.contains("opened")) {
           door.classList.add("opened");
         }
@@ -286,7 +335,8 @@ document.addEventListener("DOMContentLoaded", () => {
   const currentDay = today.getDate();
   const currentMonth = today.getMonth(); // 0 = jan, 11 = dec
 
-  if (currentMonth === 11) { // december
+  if (currentMonth === 11) {
+    // december
     const doorButtons = calendarGrid.querySelectorAll(".door");
     doorButtons.forEach((door, index) => {
       const day = shuffledDoors[index].day;

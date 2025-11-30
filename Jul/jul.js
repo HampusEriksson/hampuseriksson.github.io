@@ -330,14 +330,14 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   // --- Lås luckor efter datum ------------------
-  const today = new Date(2025, 11, 24); // TEST: Simulera 5 december (ta bort denna rad senare!)
-  // const today = new Date(); // Avkommenterad för test
+  const today = new Date();
   const currentDay = today.getDate();
   const currentMonth = today.getMonth(); // 0 = jan, 11 = dec
 
+  const doorButtons = calendarGrid.querySelectorAll(".door");
+
   if (currentMonth === 11) {
-    // december
-    const doorButtons = calendarGrid.querySelectorAll(".door");
+    // december - lås luckor som inte ska vara öppna än
     doorButtons.forEach((door, index) => {
       const day = shuffledDoors[index].day;
       if (day > currentDay) {
@@ -345,6 +345,13 @@ document.addEventListener("DOMContentLoaded", () => {
         door.style.opacity = 0.55;
         door.style.cursor = "not-allowed";
       }
+    });
+  } else {
+    // inte december - lås alla luckor
+    doorButtons.forEach((door) => {
+      door.disabled = true;
+      door.style.opacity = 0.55;
+      door.style.cursor = "not-allowed";
     });
   }
 });

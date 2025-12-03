@@ -40,7 +40,8 @@ const doorsData = [
     day: 5,
     title: "Smak",
     img: "Images/5-1.jpg",
-    text: `Idag tycker jag att du är värd något extra, bara för att du är du.`,
+    text: `Du bjuder mig på finmiddag på min födelsedag på Smak i Stockholm.
+    Ikväll ska jag laga trerätters hemma till dig.`,
   },
   {
     day: 6,

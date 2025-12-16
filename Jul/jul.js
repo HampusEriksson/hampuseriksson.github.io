@@ -151,9 +151,9 @@ const doorsData = [
   },
   {
     day: 19,
-    title: "JJ",
-    img: ["Images/19-1.jpg", "Images/19-2.jpg"],
-    text: `Vi har två andra fina vänner, JJ.`,
+    title: "Jullov",
+    img: "",
+    text: `Idag är vi på jullov och det ska vi fira med att gå ut och äta middag`,
   },
   {
     day: 20,
@@ -163,9 +163,9 @@ const doorsData = [
   },
   {
     day: 21,
-    title: "Bammarboda",
-    img: ["Images/21-1.jpg", "Images/21-2.jpg"],
-    text: `Ikväll ska vi till Bammarboda och börja julfirandet.`,
+    title: "JJ",
+    img: ["Images/19-1.jpg", "Images/19-2.jpg"],
+    text: `Vi har två andra fina vänner, JJ. Idag kommer de på jullunch hos oss.`,
   },
   {
     day: 22,

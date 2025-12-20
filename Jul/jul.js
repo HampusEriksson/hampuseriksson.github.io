@@ -159,7 +159,7 @@ const doorsData = [
     day: 20,
     title: "Vidar",
     img: ["Images/20-1.jpg", "Images/20-2.jpg", "Images/20-3.jpg"],
-    text: `JJ fick tidigare i år en liten Vidar, gud så gullig. Snart hoppas vi att vi har en egen liten knott.`,
+    text: `JJ fick tidigare i år en liten Vidar, gud så gullig. Snart hoppas vi att vi har en egen liten knott. Idag ska vi cosplaya som bebis, och bara slappa, äta och sova.`,
   },
   {
     day: 21,

@@ -190,7 +190,7 @@ const doorsData = [
     day: 24,
     title: "Väsby",
     img: "Images/24-1.jpg",
-    text: `Julen avslutas traditionsenligt i Väsby.`,
+    text: `Julen avslutas traditionsenligt i Väsby. När vi kommer tillbaka hem efter julen finns Detroit Become Human på ditt steam konto redo att spelas.`,
   },
 ];
 

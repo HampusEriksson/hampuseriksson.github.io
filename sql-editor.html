@@ -3,7 +3,7 @@
 
 <head>
   <meta charset="utf-8" />
-  <title>SQL-editor med autocomplete & SQLite (mondial)</title>
+  <title>SQL-editor med autocomplete & SQLite</title>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <!-- Ace Editor + autocomplete -->
@@ -107,6 +107,22 @@
       font-size: 0.72rem;
       padding: 0.18rem 0.5rem;
       opacity: 0.9;
+    }
+
+    .db-picker {
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+      font-size: 0.8rem;
+      color: #9ca3af;
+    }
+
+    .db-picker select {
+      padding: 0.22rem 0.45rem;
+      border-radius: 4px;
+      border: 1px solid #334155;
+      background: #0f172a;
+      color: #e5e7eb;
     }
 
     .status {
@@ -283,8 +299,8 @@
 
 <body>
   <header>
-    <h1>SQL-editor (mondial)</h1>
-    <div class="meta">Databasen <code>mondial.db</code> laddas automatiskt.</div>
+    <h1>SQL-editor med övningsdatabaser</h1>
+    <div class="meta">Välj mellan <code>mondial.db</code> och <code>skola.db</code>.</div>
   </header>
 
   <div class="toolbar">
@@ -296,6 +312,13 @@
       <button class="tab-btn" data-tab="4">Query 5</button>
     </div>
     <div class="toolbar-right">
+      <div class="db-picker">
+        <label for="dbSelect">Databas</label>
+        <select id="dbSelect" aria-label="Välj databas">
+          <option value="mondial.db">mondial.db</option>
+          <option value="skola.db">skola.db</option>
+        </select>
+      </div>
       <div class="layout-buttons">
         <button id="layoutEditor">Stor editor</button>
         <button id="layoutEqual">50/50</button>
@@ -313,7 +336,7 @@
     </aside>
 
     <div id="editorPane">
-      <div id="editor">-- Databasen mondial.db är förladdad.
+      <div id="editor">-- Välj databas ovan. mondial.db är en allmän övningsdatabas och skola.db innehåller skoldata.
       </div>
     </div>
 
@@ -337,6 +360,7 @@
     const statusEl = document.getElementById("statusText");
     const resultsEl = document.getElementById("results");
     const runBtn = document.getElementById("runBtn");
+    const dbSelect = document.getElementById("dbSelect");
     const tabButtons = Array.from(document.querySelectorAll(".tab-btn"));
     const editorPane = document.getElementById("editorPane");
     const rightPane = document.querySelector(".right");
@@ -600,25 +624,25 @@
       renderSidebarFromDb();
     }
 
-    function loadDbFromBuffer(buffer) {
+    function loadDbFromBuffer(buffer, dbName) {
       if (db) db.close();
       db = new SQL.Database(new Uint8Array(buffer));
-      setStatus("Databas mondial.db laddad.");
+      setStatus(`Databas ${dbName} laddad.`);
       clearResults();
       updateSchemaFromDb();
     }
 
-    async function loadMondial() {
-      setStatus("Laddar mondial.db...");
+    async function loadDatabase(fileName) {
+      setStatus(`Laddar ${fileName}...`);
       try {
-        const resp = await fetch("mondial.db");
+        const resp = await fetch(fileName);
         if (!resp.ok) throw new Error("HTTP " + resp.status);
         const buf = await resp.arrayBuffer();
-        loadDbFromBuffer(buf);
+        loadDbFromBuffer(buf, fileName);
       } catch (e) {
         console.error(e);
-        setStatus("Fel: mondial.db kunde inte laddas.");
-        sidebarContent.textContent = "Kunde inte ladda mondial.db.";
+        setStatus(`Fel: ${fileName} kunde inte laddas.`);
+        sidebarContent.textContent = `Kunde inte ladda ${fileName}.`;
       }
     }
 
@@ -627,12 +651,16 @@
       locateFile: file => `https://cdnjs.cloudflare.com/ajax/libs/sql.js/1.6.2/${file}`
     }).then(SQLLib => {
       SQL = SQLLib;
-      setStatus("SQLite redo, laddar mondial...");
-      loadMondial();
+      setStatus("SQLite redo, laddar vald databas...");
+      loadDatabase(dbSelect.value);
     }).catch(err => {
       console.error(err);
       setStatus("Kunde inte ladda SQLite-motorn.");
       sidebarContent.textContent = "Kunde inte starta SQLite.";
+    });
+
+    dbSelect.addEventListener("change", () => {
+      loadDatabase(dbSelect.value);
     });
 
     runBtn.addEventListener("click", () => {

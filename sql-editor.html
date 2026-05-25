@@ -300,7 +300,8 @@
 <body>
   <header>
     <h1>SQL-editor med övningsdatabaser</h1>
-    <div class="meta">Välj mellan <code>mondial.db</code> och <code>skola.db</code>.</div>
+    <div class="meta">Välj mellan <code>mondial.db</code>, <code>skola.db</code> och <code>sql-murder-mystery.db</code>.
+    </div>
   </header>
 
   <div class="toolbar">
@@ -317,6 +318,7 @@
         <select id="dbSelect" aria-label="Välj databas">
           <option value="mondial.db">mondial.db</option>
           <option value="skola.db">skola.db</option>
+          <option value="sql-murder-mystery.db">sql-murder-mystery.db</option>
         </select>
       </div>
       <div class="layout-buttons">
@@ -336,7 +338,8 @@
     </aside>
 
     <div id="editorPane">
-      <div id="editor">-- Välj databas ovan. mondial.db är en allmän övningsdatabas och skola.db innehåller skoldata.
+      <div id="editor">-- Välj databas ovan. mondial.db är en allmän övningsdatabas, skola.db innehåller skoldata
+        -- och sql-murder-mystery.db innehåller ett detektivmysterium för SQL-övningar.
       </div>
     </div>
 

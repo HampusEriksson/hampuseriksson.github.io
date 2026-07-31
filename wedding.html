@@ -34,15 +34,26 @@
 
         body {
             font-family: 'Roboto Condensed', 'Montserrat', sans-serif;
+            background-color: var(--cream-bg);
+            color: var(--text-color);
+            line-height: 1.6;
+            text-align: center;
+            min-height: 100vh;
+            position: relative;
+            z-index: 0;
+        }
+
+        body::before {
+            content: '';
+            position: fixed;
+            inset: 0;
             background-image: linear-gradient(rgba(250, 248, 245, 0.72), rgba(250, 248, 245, 0.72)), url('bakgrund-blommor.png');
             background-position: center top, center top;
             background-size: 100% 100%, 100% 100%;
             background-repeat: no-repeat, no-repeat;
             background-attachment: fixed, fixed;
-            color: var(--text-color);
-            line-height: 1.6;
-            text-align: center;
-            min-height: 100vh;
+            opacity: 1;
+            z-index: -1;
         }
 
         strong,
@@ -56,6 +67,10 @@
             padding: 80px 20px 40px;
             background: linear-gradient(180deg, #ffffff 0%, var(--cream-bg) 100%);
             border-bottom: 1px solid var(--accent-soft);
+        }
+
+        .page-content {
+            opacity: 1;
         }
 
         .subtitle {
@@ -297,15 +312,16 @@
         <p class="date">Lördag den 3 Juli 2027</p>
     </header>
 
-    <!-- Meny för snabbnavigering -->
-    <nav>
-        <a href="#program">Program</a>
-        <a href="#platser">Platser</a>
-        <a href="#info">Information</a>
-        <a href="#osa">OSA</a>
-    </nav>
+    <div class="page-content">
+        <!-- Meny för snabbnavigering -->
+        <nav>
+            <a href="#program">Program</a>
+            <a href="#platser">Platser</a>
+            <a href="#info">Information</a>
+            <a href="#osa">OSA</a>
+        </nav>
 
-    <div class="container">
+        <div class="container">
 
         <!-- Program & Tider -->
         <section id="program">
@@ -387,7 +403,7 @@
         <section id="osa">
             <h2>O.S.A.</h2>
             <div class="info-card">
-                <p>Vänligen svara om ni kan komma via formuläret nedan senast <strong>[Fyll i OSA-datum]</strong>.</p>
+                <p>Vänligen svara om ni kan komma via formuläret nedan senast <strong></strong>.</p>
                 <p style="margin-top: 10px; font-size: 0.95rem; color: #666;">I formuläret kan du också anmäla:</p>
                 <p style="font-size: 0.95rem; color: #666;">• Om barn kommer med<br>• Behov av transport<br>• Allergier eller matpreferenser<br></p>
                 <!-- Du kan länka knappen till ett Google Forms-formulär eller en e-postadress -->
@@ -395,14 +411,15 @@
             </div>
         </section>
 
+        </div>
+
+        <div class="pikachu-rain-layer" id="pikachu-rain-layer" aria-hidden="true"></div>
+
+        <footer>
+            <p>Vi ser fram emot att fira vår dag med er!</p>
+            <p style="font-size: 0.9rem; margin-top: 10px; opacity: 0.8;">Evelina & Hampus</p>
+        </footer>
     </div>
-
-    <div class="pikachu-rain-layer" id="pikachu-rain-layer" aria-hidden="true"></div>
-
-    <footer>
-        <p>Vi ser fram emot att fira vår dag med er!</p>
-        <p style="font-size: 0.9rem; margin-top: 10px; opacity: 0.8;">Evelina & Hampus</p>
-    </footer>
 
     <script>
         (function () {

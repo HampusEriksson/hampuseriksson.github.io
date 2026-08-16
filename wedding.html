@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="sv">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,8 +8,10 @@
     <!-- Typsnitt från Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@300;400;500&family=Roboto+Condensed:wght@300;400;500&display=swap" rel="stylesheet">
-    
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@300;400;500&family=Roboto+Condensed:wght@300;400;500&display=swap"
+        rel="stylesheet">
+
     <style>
         @font-face {
             font-family: 'Amsterdam Three';
@@ -64,7 +67,7 @@
 
         /* Hero / Header Header-sektion */
         header {
-            padding: 80px 20px 40px;
+            padding: 30px 20px 40px;
             background: linear-gradient(180deg, #ffffff 0%, var(--cream-bg) 100%);
             border-bottom: 1px solid var(--accent-soft);
         }
@@ -161,7 +164,7 @@
             background-color: #ffffff;
             padding: 28px 24px;
             border-radius: 8px;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.03);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03);
             margin-top: 20px;
             border: 1px solid #f0ECE1;
         }
@@ -285,6 +288,7 @@
             from {
                 transform: translateY(0);
             }
+
             to {
                 transform: translateY(calc(100vh + 340px));
             }
@@ -298,17 +302,33 @@
                 background-attachment: scroll, scroll;
             }
 
-            .info-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+            .info-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
         }
 
         @media (max-width: 600px) {
-            h1 { font-size: 3.2rem; }
-            nav a { display: inline-block; margin: 5px 8px; font-size: 0.95rem; }
-            .container { padding: 40px 15px; }
-            .info-grid { grid-template-columns: 1fr; }
+            h1 {
+                font-size: 3.2rem;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 5px 8px;
+                font-size: 0.95rem;
+            }
+
+            .container {
+                padding: 40px 15px;
+            }
+
+            .info-grid {
+                grid-template-columns: 1fr;
+            }
         }
     </style>
 </head>
+
 <body>
 
     <!-- Header / Inbjudningskänsla -->
@@ -329,93 +349,104 @@
 
         <div class="container">
 
-        <!-- Program & Tider -->
-        <section id="program">
-            <h2>Dagens Program</h2>
-            <div class="info-card">
-                <ul class="timeline">
-                    <li>
-                        <span class="time">14:45 - Vigsel</span>
-                        Sollentuna kyrka
-                    </li>
-                    <li>
-                        <span class="time">Ca 15:30 - Mingel</span>
-                        Magasinet, Almare Stäket
-                    </li>
-                    <li>
-                        <span class="time">Ca 17:00 - Middag & efterföljande dansgolv</span>
-                        Magasinet, Almare Stäket
-                    </li>
-                    <li>
-                        <span class="time">02:00 - Musiken tystnar</span>
-                    </li>
-                </ul>
-            </div>
-        </section>
+            <!-- Program & Tider -->
+            <section id="program">
+                <h2>Dagens Program</h2>
+                <div class="info-card">
+                    <ul class="timeline">
+                        <li>
+                            <span class="time">14:45 - Vigsel</span>
+                            Sollentuna kyrka
+                        </li>
+                        <li>
+                            <span class="time">Ca 15:30 - Mingel</span>
+                            Magasinet, Almare Stäket
+                        </li>
+                        <li>
+                            <span class="time">Ca 17:00 - Middag & efterföljande dansgolv</span>
+                            Magasinet, Almare Stäket
+                        </li>
+                        <li>
+                            <span class="time">02:00 - Musiken tystnar</span>
+                        </li>
+                    </ul>
+                </div>
+            </section>
 
-        <!-- Platser & Kartor -->
-        <section id="platser">
-            <h2>Hitta Hit</h2>
-            <div class="info-card">
-                <span class="time">Vigsel</span>
-                <p>Sollentuna Kyrka</p>
-                <p>Kyrkvägen 2, 192 72 Sollentuna</p>
-                <br>
-                <span class="time">Middag & Fest</span>
-                <p>Magasinet, Almare Stäket</p>
-                <p>Kortvretsvägen, 196 91 Kungsängen</p>
-                <br>
-                <span class="time">Transport</span>
-                <p><strong>Till kyrkan:</strong> Kollektivtrafik (busshållplats Sollentuna kyrka) eller promenad från pendeltågsstation Rotebro/Norrviken.</p>
-                <p style="margin-top: 10px;"><strong>Till festen:</strong>Det finns ingen kollektivtrafik till Magasinet. Lokalen ligger ca 15 minuter från kyrkan med bil med parkeringsmöjligheter. Vi kommer hjälpa till med koordinering kring transport, mer info kommer närmare bröllopet.</p>
-                <p style="margin-top: 10px;"><strong>Hem från festen:</strong> Ca 10 min med bil till pendeltågsstation. Även detta kommer att koordineras, mer info kommer närmare bröllopet.</p>
-            </div>
-        </section>
+            <!-- Platser & Kartor -->
+            <section id="platser">
+                <h2>Hitta Hit</h2>
+                <div class="info-card">
+                    <span class="time">Vigsel</span>
+                    <p>Sollentuna Kyrka</p>
+                    <p>Kyrkvägen 2, 192 72 Sollentuna</p>
+                    <br>
+                    <span class="time">Middag & Fest</span>
+                    <p>Magasinet, Almare Stäket</p>
+                    <p>Kortvretsvägen, 196 91 Kungsängen</p>
+                    <br>
+                    <span class="time">Transport</span>
+                    <p><strong>Till kyrkan:</strong> Kollektivtrafik (busshållplats Sollentuna kyrka) eller promenad
+                        från pendeltågsstation Rotebro/Norrviken.</p>
+                    <p style="margin-top: 10px;"><strong>Till festen:</strong>Det finns ingen kollektivtrafik till
+                        Magasinet. Lokalen ligger ca 15 minuter från kyrkan med bil med parkeringsmöjligheter. Vi kommer
+                        hjälpa till med koordinering kring transport, mer info kommer närmare bröllopet.</p>
+                    <p style="margin-top: 10px;"><strong>Hem från festen:</strong> Ca 10 min med bil till
+                        pendeltågsstation. Även detta kommer att koordineras, mer info kommer närmare bröllopet.</p>
+                </div>
+            </section>
 
-        <!-- Praktisk information -->
-        <section id="info">
-            <h2>Praktisk Information</h2>
-            <div class="info-grid">
-                <div class="info-card">
-                    <h3>Mat & Dryck</h3>
-                    <p>Mindre plockmat under minglet, middagsbuffé och efterrätt. Öppen bar hela kvällen. Vickning grillas på sena timmarna.</p>
+            <!-- Praktisk information -->
+            <section id="info">
+                <h2>Praktisk Information</h2>
+                <div class="info-grid">
+                    <div class="info-card">
+                        <h3>Mat & Dryck</h3>
+                        <p>Mindre plockmat under minglet, middagsbuffé och efterrätt. Öppen bar hela kvällen. Vickning
+                            grillas på sena timmarna.</p>
+                    </div>
+                    <div class="info-card">
+                        <h3>Klädkod - Kavaj</h3>
+                        <p>Kavaj innebär för herrar att man ska bära kostym. Val av färg både på kostymen och skjortan
+                            gör du själv. För damer innebär det klänning, kjol, byxdress eller dräkt.</p>
+                    </div>
+                    <div class="info-card">
+                        <h3>Barn</h3>
+                        <p>Barn är välkomna till bröllopet! Vi önskar att ni informerar oss om att de kommer när ni
+                            OSAr.</p>
+                    </div>
+                    <div class="info-card">
+                        <h3>Boende</h3>
+                        <p>Om du behöver övernatting kan du boka rum i Flygeln på Almare stäkets herrgård:</p>
+                        <p style="margin-top: 8px;">• Dubbelrum: 2 995 kr<br>• Singelrum: 1 750 kr<br><em>Bokning sker
+                                via oss, hör av dig.</em></p>
+                    </div>
+                    <div class="info-card">
+                        <h3>Gåvor</h3>
+                        <p>Den största gåvan för oss är att ni kommer och firar vår dag. Vill ni ändå uppmärksamma oss
+                            med en gåva önskar vi oss:
+                        <p style="margin-top: 8px;">• Bidrag till vår bröllopsresa via Swish till toastmasters.<br>•
+                            Donation till Barncancerfonden</p>
+                    </div>
+                    <div class="info-card">
+                        <h3>Tal & Spex</h3>
+                        <p>Vi blir jätteglada om du vill hålla tal, uppträda eller spexa! Anmälan görs till våra
+                            toastmasters. Information skickas direkt till dem.</p>
+                    </div>
                 </div>
-                <div class="info-card">
-                    <h3>Klädkod - Kavaj</h3>
-                    <p>Kavaj innebär för herrar att man ska bära kostym. Val av färg både på kostymen och skjortan gör du själv. För damer innebär det klänning, kjol, byxdress eller dräkt.</p>
-                </div>
-                <div class="info-card">
-                    <h3>Barn</h3>
-                    <p>Barn är välkomna till bröllopet! Vi önskar att ni informerar oss om att de kommer när ni OSAr.</p>
-                </div>
-                <div class="info-card">
-                    <h3>Boende</h3>
-                    <p>Om du behöver övernatting kan du boka rum i Flygeln på Almare stäkets herrgård:</p>
-                    <p style="margin-top: 8px;">• Dubbelrum: 2 995 kr<br>• Singelrum: 1 750 kr<br><em>Bokning sker via oss, hör av dig.</em></p>
-                </div>
-                <div class="info-card">
-                    <h3>Gåvor</h3>
-                    <p>Den största gåvan för oss är att ni kommer och firar vår dag. Vill ni ändå uppmärksamma oss med en gåva önskar vi oss:
-                    <p style="margin-top: 8px;">• Bidrag till vår bröllopsresa via Swish till toastmasters.<br>• Donation till Barncancerfonden</p>
-                </div>
-                <div class="info-card">
-                    <h3>Tal & Spex</h3>
-                    <p>Vi blir jätteglada om du vill hålla tal, uppträda eller spexa! Anmälan görs till våra toastmasters. Information skickas direkt till dem.</p>
-                </div>
-            </div>
-        </section>
+            </section>
 
-        <!-- OSA -->
-        <section id="osa">
-            <h2>O.S.A.</h2>
-            <div class="info-card">
-                <p>Vänligen svara om ni kan komma via formuläret nedan senast <strong></strong>.</p>
-                <p style="margin-top: 10px; font-size: 0.95rem; color: #666;">I formuläret kan du också anmäla:</p>
-                <p style="font-size: 0.95rem; color: #666;">• Om barn kommer med<br>• Behov av transport<br>• Allergier eller matpreferenser<br></p>
-                <!-- Du kan länka knappen till ett Google Forms-formulär eller en e-postadress -->
-                <a href="https://forms.gle/7unDGhojmUz4yGsi9" class="btn" target="_blank" rel="noopener noreferrer">Svara på inbjudan</a>
-            </div>
-        </section>
+            <!-- OSA -->
+            <section id="osa">
+                <h2>O.S.A.</h2>
+                <div class="info-card">
+                    <p>Vänligen svara om ni kan komma via formuläret nedan senast <strong>söndag 2/5</strong>, men gärna
+                        så fort ni vet.</p>
+                    <!-- Du kan länka knappen till ett Google Forms-formulär eller en e-postadress -->
+                    <a href="https://forms.gle/7unDGhojmUz4yGsi9" class="btn" target="_blank"
+                        rel="noopener noreferrer">Svara på inbjudan</a>
+                </div>
+            </section>
 
         </div>
 
@@ -460,4 +491,5 @@
     </script>
 
 </body>
+
 </html>

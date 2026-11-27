@@ -1,0 +1,41 @@
+:root{
+    --main-color: rgb(179, 63, 63);
+    --secondary-color: rgb(242, 243, 172);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+nav ul{
+    display: flex;
+    list-style: none;
+    justify-content: space-around;
+
+}
+
+header, footer{
+    background-color: var(--main-color);
+    padding: 20px;
+    border-radius: 2px 2px 2px 2px;
+}
+
+body{
+    background-color: var(--secondary-color);
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    min-height: 100vh;
+}
+
+main{
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+
+main img{
+max-width: 100%;
+}

@@ -1,0 +1,208 @@
+
+
+nav{
+    background-color: rgba(254, 184, 55, 0.677);
+    width: 90%;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    border-radius: 2px;
+}
+
+a{
+    color: rgba(0, 0, 0, 0.993);
+    text-decoration: none;
+    font-weight: bold;
+    font-size: larger;
+}
+
+ul{
+    display: flex;
+    list-style: none;
+    gap: 10px;
+    justify-content: space-evenly;
+}
+
+main{
+    background-color: antiquewhite;
+    min-width: 100vw;
+    flex-grow: 1;
+    padding: 10px 0 20px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+
+.foodsec{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 0.3fr 1fr;
+    width: 80%;
+}
+
+h2{
+    text-align: center;
+    grid-column: span 3;
+    margin-bottom: 10px;
+    margin-top: 15px;
+    text-decoration: underline;
+}
+
+
+body{
+    width: 100vw;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: antiquewhite;
+}
+
+header{
+    background-color: rgba(255, 213, 86, 0.54);
+    display: flex;
+    flex-direction: row;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    border: solid;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.foodsec div{
+    border: solid 1px;
+    margin: 10px 10px 10px 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    background-color: rgba(238, 187, 93, 0.657);
+    height: 100%;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    font-style: italic;
+}
+
+.foodsec img{
+    width: 80%;
+    border-radius: 100px;
+    border: solid 2px;
+    height: 80%;
+    background-color:#94b4d0d5;
+}
+
+img{
+    width: 80%;
+    margin: 10px;
+    border: solid ;
+}
+
+p{
+    padding-top: 3px;
+    padding-bottom: 3px;
+    text-align: center;
+}
+
+footer{
+    background-color: rgba(255, 172, 18, 0.667);
+    text-align: center;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    width: 100%;
+    border: solid;
+}
+
+.aboutsec{
+    width: 80%;
+    padding: 20px;
+}
+
+.homain{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+section{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 40px;
+    background-color: rgba(255, 187, 0, 0.54);
+    border: solid;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    transition: 0.3s;
+}
+
+table{
+    border-color: black;
+    border-width: 2px;
+    text-align: center;
+}
+
+td,th{
+    padding: 3px;
+}
+
+section:hover{
+    transform: scale(1.014);
+}
+
+.hugosten{
+    animation-name: slem;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    margin: 100px 0 100px;
+}
+
+@keyframes slem{
+    0%, 100%{
+        transform: scale(1);
+    }
+
+    10%{
+        transform: scaleX(1.1);
+    }
+
+    20%{
+        padding: 15px;
+    }
+
+    30%{
+        transform: scaleY(1.1)
+    }
+
+    40%{
+        transform-style: preserve-3d;
+        transform-box: fill-box;
+    }
+
+    50%{
+        transform: scale(1.3);
+    }
+
+    60%{
+        padding: 20px;
+        margin: 80px;
+        
+    }
+
+    70%{
+
+    }
+
+    80%{
+
+    }
+
+    90%{   
+    }
+}

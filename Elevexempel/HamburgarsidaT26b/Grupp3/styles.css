@@ -1,0 +1,220 @@
+:root {
+    --main-color: rgb(255,0,0);
+    --secondary-color: rgb(208, 193, 155);
+    --tetriary-color: rgb(243, 172, 59);
+    --color4: rgb(109, 102, 92);
+    --color5: rgb(253, 207, 133);
+    --color6:   rgb(252, 215, 121);
+}
+
+* {
+    margin: 0px;
+    padding: 0px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: lighter;
+    font-style: italic;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    flex-grow: 0.5;
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    grid-template-columns: 100vw;
+    align-items: center;
+    background-color: var(--tetriary-color);    
+}
+
+header ul {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    list-style: none;
+    padding-inline-start: 0;
+    justify-content: space-around;
+}
+
+nav {
+    grid-row-start: 2;
+    background-color: var(--color5);
+    height: 50;
+    flex: 1;
+}
+
+a {
+    text-decoration: none;
+    color: var(--color4);
+    font-size: 150%;
+    width: 20vw;
+    display: flex;
+    justify-content: center;
+}
+
+nav li {
+    width:20vw;
+    height:5vh;
+    display: flex;
+    justify-content: center;
+
+    border: 2px solid transparent;
+    transition: border-color 0.3s ease;
+    border-top: 2px solid black;
+    border-bottom: 2px solid black;
+
+    transition: 0.5s;
+}
+
+nav li:hover {
+    background-color: rgb(255, 195, 98);
+    scale: 1.05;
+    border-radius: 8px;
+    border-color: rgb(250, 199, 117);
+}
+
+main {
+    background-color: var(--main-color);
+    flex-grow: 9;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 0.1fr 1fr;
+    text-align: center;
+}
+
+
+.home-titel {
+    padding: 15px;
+    font-size: 35px;
+}
+
+section {
+    background-color: var(--secondary-color);
+}
+
+section img {
+    width: 250px
+}
+
+section table {
+    display: grid;
+    justify-content: center;
+}
+
+section td {
+    border: solid 1px;
+}
+
+section ul {
+    display: grid;
+    justify-content: center;
+}
+
+.bild_meurl {
+    width: 50px;
+    display: grid;
+    grid-row-start: 1;
+    justify-content: center;
+
+    margin: 0 auto 0 auto;
+    padding: 5px;
+}
+
+section img.william-bild {
+    height: 250px;
+    width:400px;
+}
+
+section p {
+    padding: 10px;
+}
+
+.food-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 0.5fr 0.25fr;
+    
+}
+
+.burger-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 0.01fr 1fr auto;
+}
+
+.burger-title {
+    grid-column: span 2;
+    margin: 10px;
+    font-size: 30px;
+    text-decoration: underline;
+    font-weight: 400;
+}
+
+.side-title {
+    grid-column: span 2;
+     margin: 10px;
+    font-size: 30px;
+    text-decoration: underline;
+    font-weight: 400;
+}
+
+.side-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr  auto;
+    align-items: center;
+}
+
+.home-section-1 {
+    background-color: var(--color6);
+    border-top: 2px solid black;
+    border-bottom: 2px solid black;
+}
+
+#resturang-namn {
+    font-weight: bold;
+    font-size: 30px;
+}
+
+.LocationsGrid {
+    background-color: var(--secondary-color);
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+}
+
+.grid-sv {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background-color: var(--color6);
+    align-items: center;
+}
+
+.grid-dk {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+}
+
+.loc-sv {
+    gap: 8px;
+    list-style: none;
+    padding-inline-start: 0;
+        font-size: 40px;
+}
+
+.loc-dk {
+    gap: 8px;
+    list-style: none;
+    padding-inline-start: 0;
+    font-size: 40px;
+}
+
+footer {
+    flex-grow: 0.5;
+    background-color: var(--tetriary-color);
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}

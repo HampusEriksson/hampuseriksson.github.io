@@ -1,0 +1,116 @@
+:root{
+    --main-color: #000000;
+    --secondary-color:rgb(0, 45, 5) ;
+    --color-footer: rgb(16, 16, 16) ;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    width: 100vw;
+    background-color: var(--main-color);
+}
+
+header {
+    background-color: var(--main-color);
+    margin-top: 4vh;
+
+}
+
+main{
+    background-color: var(--main-color);
+    display: flex;
+    flex-direction: column;
+    margin-top:6%;
+    flex-grow: 1;
+}
+
+footer{
+    padding: 5%;
+    background-color: var(--color-footer);
+}
+
+section{
+    background-color: var(--secondary-color);
+    width: 80vw;
+}
+
+.divfood{
+    background-color: var(--secondary-color);
+     width: 80vw;
+    margin-left: 10vw;
+    min-height: 40vh;
+}
+
+.divfood section{
+        min-height: 50%;
+
+}
+
+summary{
+}
+
+.index section {
+    padding-bottom: 3%;
+    padding-top: 3%;
+}
+
+
+
+ul {
+    display: flex;
+    justify-content: space-around;
+}
+
+a {
+    color: white;
+}
+
+img {
+    width: 60vw;
+}
+
+
+div, section h1, h2, h3, p {
+    text-align: center;
+    color: white;
+}
+
+th, td {
+    color: white;
+    text-align: center;
+    padding-top: 2vh;
+    padding-left: 20vw;
+    
+}
+
+* {
+    padding: 0;
+    margin: 0;
+}
+.mittend {
+    padding-left: 8vw;
+    padding-right: 8vw;
+}
+.hej {
+    padding-bottom: 2vh;
+}
+.logo {
+    width: 50vw;
+    height: 50vw;
+    padding-left: 15vw;
+}
+li {
+    color: white;
+}
+
+.sec2{
+    padding-bottom: 3%;
+}
+
+.fooddet{
+    margin-top: 2%;
+    margin-bottom: 2%;
+    text-align: start;
+}

@@ -1,0 +1,132 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: copperplate;
+    text-shadow: 5px 5px 5px #2f3c4f;
+}
+
+:root{
+    --main-color: rgb(161, 164, 173);
+    --secondary-color: #626f92;
+}
+
+main{
+    background-color: var(--main-color);
+    padding: 1px;
+    width: 100vw;
+}
+body{
+    background-color: var(--main-color);
+}
+
+section{
+    background-color: var(--secondary-color);
+    margin: 10px;
+    border: double #2f3c4f 5px;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+nav ul{
+    display: flex;
+    justify-content: space-around;
+    background-color: #2f3c4f;
+    color:#2f3c4f;
+    padding: 10px;
+    border: double #506f86;
+    border-radius: 5px;
+}
+
+nav a{
+    color: aliceblue;
+    text-decoration: none;
+    font-family: copperplate;
+}
+
+nav a:hover{
+    background-color: #506f86;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+h2{
+    text-align: center;
+    color: aliceblue;
+}
+
+header{
+    background-color: var(--main-color);
+    padding: 10px;
+}
+
+.resturangnamn{
+color: aliceblue;
+font-size: 23px;
+text-align: center;
+}
+
+footer{
+    text-align: center;
+    background-color: #2f3c4f;
+    color: aliceblue;
+}
+
+.bild1{
+    padding: 20px;
+    width: 200px;
+}
+
+.bild2{
+    align-items: center;
+    padding: 10px;
+    width: 80%;
+    border: double 5px;
+    border-radius: 5px;
+}
+
+p{
+    color: aliceblue;
+}
+
+.tub{
+    font-size: 20px;
+}
+
+.aboutbild{
+    width: 80%;
+}
+
+.section1, img {
+    display: flex;
+    width: 100%;
+    color: white;
+}
+
+.section2{
+    display: flex;
+    color: white;
+    width: 50%;
+    
+}
+
+.drickor{
+    color: aliceblue;
+}
+
+.bild3{
+    align-items: center;
+    padding: 10px;
+    width: 70%;
+    border: double 5px;
+    border-radius: 5px;
+}
+
+.text{
+    display: flex;
+    color: white;
+    gap: 10px;
+    list-style-type: none;
+    padding: 10px;
+}

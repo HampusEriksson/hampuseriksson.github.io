@@ -1,0 +1,192 @@
+:root{
+    --main-color: bisque ;
+    --secondary-color: rgb(222, 196, 92);
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+
+
+
+main{
+    background-color: var(--main-color);
+    flex-grow: 1;
+
+}
+
+section{
+    background-color: var(--secondary-color);
+}
+
+ul {
+    display: flex;
+    justify-content: space-around;
+    list-style: none;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+    
+}
+
+li::after{
+
+}
+
+
+
+
+
+li:hover{
+    font-weight: 600;
+    
+
+}
+
+header {
+
+    background-color: bisque;
+    padding: 20px;
+
+}
+
+body{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+section{
+    margin: 10px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 5px;
+    border: solid black 4px;
+}
+
+div img{
+width: 80vw;
+
+}
+
+footer{
+background-color: bisque;
+text-align: center;
+padding: 15px;
+
+}
+
+.burgers{
+text-align: center;
+display: flex;
+flex-direction: column;
+border: solid black 4px;
+padding: 30px;
+
+
+}
+
+.mg {
+    margin: 20px;
+    border: solid black 2px;
+    border-radius: 5px;
+    padding: 10px;
+    transition: transform 0.3s ease;
+    
+    
+}
+
+.hover p{
+display: none;
+
+
+}
+
+.hover:hover p{
+display: contents;
+}
+
+img{
+border-radius: 10px;
+width: 80vw;
+margin-bottom: 15px;
+}
+
+.locations{
+display: flex;  
+flex-direction: column;
+gap: 20px;
+margin-top: 30px;
+}
+
+.mg img {
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+.mg:hover{
+    transform: scale(1.04);
+}
+
+
+.hover{
+    transition: contents 2.0s ease;
+}
+
+
+.flexbox{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    
+
+}
+
+.drink-flexbox{
+display: flex;
+}
+
+.drinks{
+display: flex;
+flex-direction: column;
+width: 50%;
+
+}
+
+table{  
+width: 90%;
+border-collapse: collapse;
+margin: 20px 0;
+}
+
+th, td{
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid;
+}
+
+tbody tr:hover{
+    background-color: bisque;
+}
+
+.hover{
+    display:flex;   
+    flex-direction: row;
+}
+
+
+.side-dish{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+    margin-top: 30px;
+}
+

@@ -1,0 +1,141 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+:root{
+    --main-color: rgb(234, 211, 191);
+}
+
+body{
+    background-color: var(--main-color)
+}
+
+h1{
+    color: rgb(223, 69, 3);
+    text-align: center;
+    margin: 10px;
+    font-size: 80px;
+}
+
+nav ul{
+    display: flex;
+    justify-content: space-around;
+    list-style-type: none;
+    padding: 5px;
+    background-image: url(trä3.png)
+}
+
+a{
+    text-decoration: none;
+    font-size: 17px;
+    color: black;
+    position: relative;
+}
+
+a::after{
+    content:"";
+    position: absolute;
+    left: 0;
+    bottom: -2px;
+    width: 0%;
+    height: 2px;
+    background: rgb(108, 50, 50);
+    transition: width 0.3s;
+}
+
+a:hover::after{
+    width: 100%;
+}
+
+body{
+    background-image: url(trä2.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+footer{
+    background-color: rgb(94, 57, 57);
+    padding-top: 10px;
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    color: aliceblue;
+}
+
+.sect1{
+    display: flex;
+}
+
+.sect2{
+    margin-top: 20px;
+    text-align: center;
+}
+
+.cook{
+    width: 65vw;
+    margin-left: 17.5vw;
+    border-radius: 100px;
+}
+
+.cook2{
+    width: 27vw;
+    height: 50vh;
+    border-radius: 10px;
+    margin-left: 1.5vw;
+}
+
+.cook3{
+    height: 40vh;
+    border-radius: 20px;
+}
+
+.cook4{
+    width: 55vw;
+    margin-left: 22.5vw;
+}
+
+h3{
+    text-align: center;
+    
+}
+
+h2{
+    text-align: center;
+}
+
+.sect3{
+    display: grid;
+    grid-template-columns: 1fr 1fr ;
+    grid-template-rows:  1fr 1fr 1fr ;
+    background-image: url(trä.png);
+    background-size: cover;
+    width: 60vw;
+    margin-left: 20vw;
+    margin-top: 30px;
+}
+
+.sect3 div{
+    border: solid black 2px ;
+    color: rgb(41, 2, 2);
+}
+
+.sect4{
+    display: flex;
+    justify-content: center;
+    gap: 300px;
+    color: rgb(225, 179, 154);
+    background-image: url(trä4nojoke.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 30px 30px 30px 30px;
+}
+
+.div1{
+    padding: 10px;
+    background-image: url(trä5.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 20px;
+}
+

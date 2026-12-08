@@ -1,0 +1,60 @@
+body {
+    background: #fff7ec;
+    color: #2b1a14;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    justify-content: center;
+    padding: 20px;
+    background: #2b1a14;
+}
+
+header a {
+    color: white;
+    text-decoration: none;
+}
+
+header a:hover {
+    color: #f2a65a;
+}
+
+main {
+    width: 90%;
+    margin: 30px auto;
+    gap: 25px;
+}
+
+main section {
+    padding: 30px;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px #2b1a1420;
+}
+
+.top {
+    color: white;
+    background: #7e321e;
+}
+
+main section h2 {
+    font-size: 32px;
+}
+
+.logga,
+.kök {
+    width: 80%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+main section:not(.top) {
+    background: white;
+}
+
+footer {
+    padding: 20px;
+    color: white;
+    background: #2b1a14;
+}

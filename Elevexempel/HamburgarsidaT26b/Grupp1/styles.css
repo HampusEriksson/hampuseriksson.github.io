@@ -1,0 +1,313 @@
+:root{
+    --main-color: rgb(255,0,0);
+    --secondary-color: rgb(21, 188, 24);
+}
+
+main{
+    background-color: var(--main-color);
+}
+
+section{
+    background-color: var(--secondary-color);
+}
+
+
+
+
+/* Grundinställningar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #171513;
+    color: #f5eee5;
+    line-height: 1.6;
+}
+
+
+header {
+    width: 100%;
+    background-color: #100e0c;
+    padding: 22px 8%;
+    border-bottom: 2px solid #d97732;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 55px;
+    list-style: none;
+}
+
+nav a {
+    color: #f5eee5;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: 0.3s ease;
+}
+
+nav a:hover {
+    color: #e87932;
+}
+
+
+
+main {
+    width: 100%;
+}
+
+/* Gemensam design för sektionerna */
+main section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 85px 40px;
+    text-align: center;
+}
+
+h2 {
+    color: #f5eee5;
+    font-size: 38px;
+    margin-bottom: 30px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+
+
+main section:first-child {
+    max-width: 100%;
+    padding: 100px 8%;
+    background:
+        linear-gradient(rgba(15, 12, 9, 0.35), rgba(15, 12, 9, 0.85));
+}
+
+main section:first-child h2 {
+    font-size: 54px;
+    color: #f3a15d;
+    margin-bottom: 35px;
+}
+
+main section:first-child img {
+    width: 100%;
+    max-width: 850px;
+    height: 430px;
+    object-fit: cover;
+    border-radius: 18px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.6);
+    transition: transform 0.4s ease;
+}
+
+main section:first-child img:hover {
+    transform: scale(1.025);
+}
+
+main section:first-child p {
+    font-size: 20px;
+    margin-top: 20px;
+    color: #e8ded2;
+}
+
+main section:first-child p:last-child {
+    color: #e87932;
+    font-size: 26px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-top: 12px;
+}
+
+
+
+main section:nth-child(2) {
+    background-color: #211d19;
+    max-width: 100%;
+    padding: 90px 8%;
+}
+
+main section:nth-child(2) img {
+    width: 100%;
+    max-width: 700px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin-bottom: 25px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
+}
+
+main section:nth-child(2) p {
+    font-size: 18px;
+    color: #d7c9b9;
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+
+
+footer {
+    background-color: #0e0c0a;
+    border-top: 2px solid #d97732;
+    padding: 35px 20px;
+    text-align: center;
+}
+
+footer p {
+    color: #bdb1a4;
+    font-size: 15px;
+    margin: 7px 0;
+}
+
+
+
+@media (max-width: 768px) {
+
+    header {
+        padding: 18px 10px;
+    }
+
+    nav ul {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    main section {
+        padding: 55px 20px;
+    }
+
+    main section:first-child h2 {
+        font-size: 35px;
+    }
+
+    h2 {
+        font-size: 30px;
+    }
+
+    main section:first-child img {
+        height: 280px;
+    }
+
+    main section:nth-child(2) img {
+        height: 250px;
+    }
+
+    main section:first-child p {
+        font-size: 17px;
+    }
+}
+
+
+
+
+.locations-page main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 45px 7%;
+    gap: 35px;
+}
+
+
+.locations-page main section {
+    width: 100%;
+    max-width: 1250px;
+    padding: 45px 55px;
+    background: #211d19;
+    border: 1px solid #49372b;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.3);
+}
+
+
+.locations-page main section h2 {
+    color: #e87932;
+    font-size: 40px;
+    font-weight: 800;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    margin-bottom: 30px;
+}
+
+
+.locations-page main section img {
+    width: 100%;
+    height: 330px;
+    object-fit: cover;
+    border-radius: 14px;
+    margin-bottom: 35px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
+    transition: transform 0.4s ease;
+}
+
+.locations-page main section img:hover {
+    transform: scale(1.015);
+}
+
+
+.locations-page main section ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    list-style: none;
+}
+
+
+.locations-page main section ul li {
+    flex: 1;
+    max-width: 260px;
+    padding: 23px 20px;
+    background: #30271f;
+    border: 1px solid #80502f;
+    border-radius: 12px;
+    color: #f5eee5;
+    font-size: 19px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+}
+
+
+.locations-page main section ul li:hover {
+    background: #e87932;
+    color: #171513;
+    border-color: #e87932;
+    transform: translateY(-7px);
+    box-shadow: 0 10px 25px rgba(232, 121, 50, 0.25);
+}
+
+
+.locations-page main section:nth-child(2) {
+    background: #191613;
+}
+
+
+.locations-page footer {
+    margin-top: 20px;
+}
+
+
+
+
+
+footer {
+    margin-top: 20px;
+}
+

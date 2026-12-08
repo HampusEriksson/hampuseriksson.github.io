@@ -1,0 +1,188 @@
+*{
+    text-decoration: none;
+  
+    margin: 0px;
+   
+}
+body{
+    background-color: rgb(253, 247, 236);
+    height: 200vh;
+    width: 100vw;
+}
+:root{
+    --main-color: rgb(255,0,0);
+    --secondary-color: rgb(253, 247, 236);
+}
+
+header{
+    position: sticky;
+    top: 0;
+    z-index: 10000000000000;
+}
+main{
+    background-color: var(--main-color);
+}
+
+footer{
+background-color: rgb(164, 18, 18);
+align-items: end;
+color: rgb(255, 241, 219);
+padding: 1px;
+text-shadow: 1px 1px black;
+}
+
+section{
+    background-color: var(--secondary-color);
+}
+nav ul{
+    display: flex;
+    justify-content: space-around center 3px;
+    background-color: rgb(164, 18, 18);
+    padding: 10px;
+    padding-right: 0px;
+    border: 2px;
+    width: 100vw;
+    align-items: center;
+  
+    box-sizing: border-box;
+}
+
+
+nav img{
+    width: 8vw;
+    z-index: 105;
+}
+a:hover{
+    transition: 0.1s;
+    background-color:   rgba(30, 30, 30, 0.239);
+    border-radius: 15px;
+    
+}
+
+.Burgare2{
+   font-size: 20px;
+}
+
+a{
+    color: rgb(255, 241, 219);
+    font-family: serif;
+    font-weight: 475;
+    font-size: 3.5vw;
+    margin-left: 15px;
+    text-shadow: 2px 2px black;
+    padding: 6px;
+}
+p, h1, h2, h3, h4, h5{
+    font-style: italic;
+}
+.welcome{
+    font-size: 7vw;
+    margin: 10px;
+    margin-bottom: 15px;
+}
+.center{
+    align-items: center;
+    justify-content: center;
+}
+img{
+    border-radius: 20px;
+}
+.fit{
+    width: 90vw;
+    height: auto;
+    border-radius: 10px;
+    margin-left: 5vw;
+}
+h3{
+    font-style: italic;
+    
+
+}
+.underrubrik{
+    font-size: 3vw;
+}
+
+a:nth-child(2)::before {
+  content: "🏠";
+}
+
+a:nth-child(3)::before {
+  content: "🍴";
+}
+
+a:nth-child(4)::before {
+  content: "🥤";
+}
+
+a:nth-child(5)::before {
+  content: "🌐";
+}
+
+a:nth-child(6)::before {
+  content: "📍";
+}
+.bigtext{
+    font-size: 100px;
+}
+.center{
+    display: flex;
+    justify-content: center;
+}
+
+
+
+
+
+
+
+
+
+
+
+div img{
+    width: 20vw;
+    
+}
+.information{
+    background-color: antiquewhite;
+    border-radius: 15px;
+}
+.bildspelfood{
+    position: relative;
+    width: 90vw;
+    height: 500px;
+    overflow: hidden;
+    z-index: 1;
+    align-content: center;
+    object-fit: cover;
+}
+.bildspelfood > div{
+    position: absolute;
+    top: 10vw;
+    left: 5vw;
+    height: auto;
+   
+    opacity: 0;
+    animation: visaBild ease-in-out infinite 9s;
+}
+.bildspelfood > div:nth-last-child(1){
+    animation-delay: 0s;
+}
+.bildspelfood > div:nth-last-child(2){
+    animation-delay: 3s;
+}
+.bildspelfood > div:nth-last-child(3){
+    animation-delay: 6s;
+}
+@keyframes visaBild{
+    0% {opacity: 0;}
+    5% {opacity: 1;}
+    30% {opacity: 1;}
+    35% {opacity: 0;}
+    90% {opacity: 0;}
+    100% {opacity: 0;}
+}
+.bildspelfood img{
+    width: 100%;
+    height: auto;
+}

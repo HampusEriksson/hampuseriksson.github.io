@@ -1,0 +1,264 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(to bottom, rgb(85, 34, 4), );
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    min-height: 100vh;
+    min-width: 100vw;
+    display: flex;
+    flex-direction: column;
+}
+
+
+.denna{
+  text-decoration: underline;
+  color:  rgb(242, 166, 52)
+}
+
+
+nav a {
+    text-decoration: none;
+    color: rgb(35, 35, 95);
+    font-weight: bold;
+    font-style: italic;
+    font-size: 17px;
+    transition: color 0.2s;
+    z-index: 3;
+}
+
+.andrabilden {
+    width: 40vw;
+}
+
+ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 60px;
+    background-color: white;
+    list-style: none;
+    gap: 5vw;
+    position: fixed;
+
+}
+
+nav ul li:hover {
+    background-color: rgb(238, 230, 230);
+
+}
+
+nav li {
+    width: 80px;
+    justify-content: center;
+    justify-items: center;
+    height: 60px;
+    align-content: center;
+    padding: 15px;
+
+}
+
+.sista {
+    width: 108px;
+}
+
+main {
+    flex-grow: 1;
+    flex-direction: column;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 600px;
+    background-color: rgb(250, 246, 240);
+    ;
+    background: linear-gradient(rgba(250, 235, 215, 0), rgba(250, 235, 215, 0.336), rgba(250, 235, 215, 0.815), rgb(250, 246, 240) 100px);
+
+}
+
+.imgetta {
+    height: 47px;
+    align-items: top;
+    align-self: top;
+    align-content: center;
+    margin-top: -8px;
+    width: 50px;
+}
+
+
+
+
+.förstatexten {
+    line-height: 37px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 20px;
+    height: min-content;
+    z-index: 5;
+    width: 100vw;
+    padding-left: 100px;
+    padding-right: 100px;
+    margin-bottom: 70px;
+
+
+
+
+}
+
+p {
+    color: black;
+
+}
+
+
+h2 {
+    font-size: 40px;
+    margin-top: 140px;
+    margin-bottom: 10px;
+    margin-left: 100px;
+    background: linear-gradient(to right, rgb(242, 166, 52), rgb(233, 26, 26));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-weight: 800;
+}
+
+.bilden {
+    width: 100%;
+    display: block;
+    max-width: none;
+    position: fixed;
+    z-index: -2;
+    height: 95vh;
+    top: 0;
+    left: 0;
+}
+
+
+.andra {
+    margin-top: 50px;
+}
+
+footer {
+    background-color: rgba(0, 0, 0);
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    height: 10vh;
+    align-items: center;
+    color: white;
+    z-index: 6;
+}
+
+.namnet {
+    color: white;
+}
+
+
+
+
+
+
+
+
+.hoverett {
+  width: auto !important;
+  height: auto !important;
+  padding: 0 !important;
+}
+
+.hoverett:hover {
+  background-color: transparent !important;
+}
+
+.knapp {
+ padding: 10px;
+  color: white;
+  border-radius: 5px;
+  position: relative;
+  z-index: 50;
+  cursor: pointer;
+  display: flex;
+  justify-self: right;
+  height: 40px;
+  width: 88px;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  font-size: 21px;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  font-weight: 900;
+  margin-top: -5px;
+
+  animation: blinka 2s infinite alternate;
+}
+
+
+.nej:hover {
+  background-color: transparent !important;
+}
+
+
+.knapp::after {
+  content: "Tryck!!";
+}
+
+body:has(.dold:checked) .knapp::after {
+  content: "Stäng av!";
+}
+
+.dold {
+  display: none;
+}
+
+body:has(.dold:checked) .bilden {
+  animation: rgbSkifte 1s linear infinite, ljusblank 1s infinite;
+  background: linear-gradient(-45deg, #e7a38f, #efa5c1, #92d4ec, #91c6ba);
+  background-size: 400% 400%;
+}
+
+body:has(.dold:checked) .knapp {
+  animation: färg 2s ease infinite, snurra 2s linear infinite ;
+  background: linear-gradient(-45deg, #60a671, #f5d539, #828aff, #f9920a);
+  background-size: 400% 400%;
+}
+
+
+@keyframes blinka {
+  0%, 40%, 80% { background-color: #ff0055; }
+  20%, 60%, 100% { background-color: #007bff; }
+}
+
+
+@keyframes rgbSkifte {
+  0% { filter: hue-rotate(0deg); }
+  100% { filter: hue-rotate(360deg); }
+}
+
+@keyframes flytanderam {
+  0% { border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%; }
+  50% { border-radius: 30% 60% 70% 40% / 50% 60% 30% 60%; }
+  100% { border-radius: 50% 50% 40% 60% / 40% 70% 50% 60%; }
+}
+
+@keyframes ljusblank {
+  from { -webkit-mask-position: 150%; }
+  to { -webkit-mask-position: -50%; }
+}
+
+
+@keyframes snurra {
+  from {
+    transform: rotate(0deg) ;
+
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}

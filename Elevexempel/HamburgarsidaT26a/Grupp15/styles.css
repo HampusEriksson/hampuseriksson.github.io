@@ -1,0 +1,156 @@
+:root {
+    --main-color: rgb(246, 250, 253);      /* Sval isvit */
+    --secondary-color: rgb(219, 234, 246); /* Mjuk himmelsblå */
+    --accent-color: rgb(111, 142, 210);      /* Klar koboltblå (till .drawline & hover) */
+}
+body{
+background-color: var(--accent-color);
+border: solid;
+}
+
+main{
+    background-color: var(--main-color);
+    
+}
+
+section{
+    background-color: var(--secondary-color);
+    
+}
+
+.li1, .li2, .li3, .li4, .li5{
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    list-style-type: none;
+    padding-top: 15px;
+    min-width: auto;
+}
+
+
+a{
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    font-size: large;
+}
+h2,h1{
+    font-style: italic;
+    display: flex;
+    justify-content: center;
+    padding-top: 30px;
+    
+}
+main img{
+    width: 30%;
+display: flex;
+margin-left: auto;
+margin-right: auto;
+border: solid;
+border-radius: 20px;
+box-shadow:0 4px 12px rgba(0, 0, 0, 9.15);
+}
+
+main p{
+    display: flex;
+    justify-content: center;
+}
+
+section p{
+    margin: 50px;
+    padding: 20px;
+    font-size: 22px;
+    background-color: rgb(195, 201, 218);
+    border-radius: 20px;
+    
+
+}
+.topp{
+    padding: 30px;
+}
+
+
+section li{
+    
+    display: grid;
+    grid-template-columns: auto;
+    
+}
+
+h3{
+    display: flex;
+    justify-content: center;
+}
+
+footer{
+    background-color: rgb(119, 129, 210);
+    padding-left: 10px;
+}
+.underline1,.underline2{
+    padding: 30px;
+}
+
+.table1{
+    padding: 2%;
+    margin: 20px;
+    padding-bottom: 20px;
+    background-color: rgb(187, 190, 214);
+    border: solid;
+    margin-left: 50%;
+transform: translate(-50%, -50%);
+margin-top: 100px;
+}
+.drink{
+    display: flex;
+
+}
+
+div p{
+    background-color: rgb(172, 215, 172);
+    border: solid;
+        display: flex;
+        justify-content: center;
+margin-left: 50%;
+transform: translate(-50%, -50%);
+margin-top: 100px;
+}
+.drawline {
+    position: relative;
+    display: table;
+    margin: 0 auto; /* Centrerar rubriken i mitten */
+    text-decoration: none;
+    color: black;
+    padding-bottom: 10px;
+
+}
+
+.drawline::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -4px;
+    height: 2px;
+    width: 0%;
+    background-color: rgb(44, 20, 180);
+    transition: width 0.5s ease;
+}
+
+.drawline:hover::after {
+    width: 100%;
+}
+a {
+    padding: 10px;
+    border-radius: 20px;
+    display: inline-block;
+    transition: background-color 0.5s ease;
+}
+
+a:hover {
+    background-color: rgb(76, 89, 193);
+}
+
+main{
+    margin-bottom: 30px;
+}
+.green{
+    background-color: rgb(187, 190, 214);
+}

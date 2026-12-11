@@ -1,0 +1,218 @@
+*{
+    color: white;
+}
+    .arvo-regular{
+  font-family: "Arvo", serif;
+  font-weight: 400;
+  font-style: normal;
+  margin: 5px;
+}
+
+body{
+    min-width: 100vw;
+    max-width: 100vw;
+}
+
+img{
+    max-width: 100vw;
+    height: auto;
+}
+
+
+:root{
+    --main-color: rgb(0, 0, 0);
+    --secondary-color: rgb(196, 156, 64);
+}
+
+main{
+    background-color: var(--main-color);
+    
+}
+
+table{
+    max-width: 100vw;
+    height: auto;
+}
+
+section{
+    background-color: var(--main-color);
+     display: grid;
+   grid-template-rows: repeat();
+    
+}
+
+body{
+    background-color: rgb(0, 0, 0);
+}
+nav{
+    border-bottom: solid 2px var(--secondary-color);
+    margin: 0px;
+    
+}
+ul{
+    display: flex;
+    list-style-type:none;
+    border-radius: 10px;
+    justify-content: center;
+    gap: 125px;
+    font-size: x-large;
+    
+
+    }
+
+a{
+    text-decoration: none;
+    color: var(--secondary-color);
+    position: relative;
+}
+
+a::after {
+    content:"";
+    position:absolute;
+    left: -2.5%;
+    bottom: -4px;
+    height: 2px;
+    width: 10%;
+    background: var(--secondary-color);
+    transition: width 0.3s;
+}
+   a:hover::after{
+        width: 107.5%;
+    }
+
+
+.imgr1{
+
+    width: 100%;
+    grid-column: 2;
+    grid-row: 2;
+    height: 100% ;
+}
+
+.phistory{
+    display: grid;
+    grid-template-columns: 6fr 4fr;
+}
+
+.col2{
+    grid-column: span 2;
+}
+h2{
+    color: var(--secondary-color);
+    font-weight: bold;
+    text-decoration: underline;
+}
+p{
+    margin: 10px;
+}
+
+#hotdrinksimg{
+    width: 44%;
+    border: 3px dotted var(--secondary-color);
+    border-radius: 6%;
+    max-width: 44%;
+}
+
+.drinkssection{
+    display: flex;
+  
+}
+
+#colddrinksimg{
+    border: 3px dotted var(--secondary-color);
+    border-radius: 6%;
+    
+}
+
+#colddrinkstitle{
+    position: relative;
+    left: 14.5% ;
+}
+
+#hotdrinkstitle{
+    position: relative;
+    left: 16.5% ;
+    
+}
+
+.drinkstable{
+    font-size: larger;
+    padding: 2.5%;    
+    padding-left: 10%;
+}
+
+.namnonummer{
+    position: relative;
+    text-align: center;
+}
+
+.logo{
+    width: 40%;
+    margin-left: 29.5%;
+    border: var(--secondary-color)dotted 4px;
+    border-radius: 2%;
+}
+
+.bodyimgkitchen{
+    margin-left: 29%;
+    border: var(--secondary-color)dotted 4px;
+    border-radius: 2%;
+}
+
+.homep{
+    font-size: medium;
+}
+
+.homebody{
+    text-align: center;
+
+}
+
+
+.homebody::before,
+.homebody::after {
+    content: "";
+    position: absolute;
+    top: 100px;
+    bottom: -55%;
+    width: 90px;
+    pointer-events: none;
+    z-index: 10;
+    opacity: 0.8;
+
+    background-image:
+        radial-gradient(circle, #f5df91 1px, transparent 2px),
+        radial-gradient(circle, #d4af37 2px, transparent 3px),
+        radial-gradient(circle, #fff0b3 1px, transparent 2px),
+        radial-gradient(circle, #b99536 1px, transparent 2px);
+
+    background-size:
+        37px 53px,
+        49px 71px,
+        29px 83px,
+        61px 47px;
+
+    background-position:
+        0 0,
+        15px 20px,
+        8px 35px,
+        25px 10px;
+}
+
+
+.homebody::before {
+    left: 8px;
+}
+
+
+.homebody::after {
+    right: 8px;
+}
+
+#foodbody{
+    text-align: center;
+}
+
+#classicburger{
+    width: 50%;
+}

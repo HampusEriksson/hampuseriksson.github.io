@@ -1,0 +1,157 @@
+:root{
+    --main-color: rgb(46, 46, 46);
+    --secondary-color: rgb(198, 185, 163);
+    --third-color: rgb(27, 42, 74);
+    --fourth-color: rgb(115, 115, 130);
+}
+
+*{
+    margin: 0px;
+    padding: 0px;
+    max-width: 100vw;
+    
+
+}
+
+body{
+    background-color: var(--main-color);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    
+
+}
+
+main{
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-self: center;
+}
+
+section{
+    background-color: var(--secondary-color);
+    padding: 15px;
+    flex-grow: 1;
+}
+
+
+
+nav ul{
+    display: flex;
+    flex-direction: row;
+    list-style-type: none;
+    font-size: 15px;
+    gap: 30px;
+    
+}
+
+section img{
+    max-width: 90vw;
+    border-radius: 5px;
+    border: 5px;
+    border-style: double;
+    max-width: 75%;
+    padding: 20px;
+    margin: 20px;
+}
+
+.center {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 55vw;
+   
+}
+
+.centrerad-vänstertext {
+    margin: 0 auto;
+    text-align: left;
+}
+
+section p{
+    display: flex;
+    justify-content: center;
+    max-width: 50vw;
+    
+
+}
+
+.bild{
+    padding: 20px;
+}
+a {
+    text-decoration: none;
+    color: rgb(200, 188, 188);
+    font-size: 20px;
+    position: relative;
+    transition: color 0.2s ease;
+    
+    }
+
+    a::after {
+        content: "";
+        position: absolute;
+        width: 100%;
+        left: 0px;
+        bottom: -4px;
+        width: 0px;
+        height: 2px;
+        background-color: rgb(238, 233, 233);
+        transition: width 0.4s ease;
+
+
+    }
+    
+a:hover::after {
+    width: 100%;
+}
+
+a:hover{
+    
+    color: rgb(238, 233, 233);
+    
+}
+
+header {
+    background-color: var(--third-color);
+    height: 4vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: sticky;
+    z-index: 1000;
+    top: 0px;
+    width: 55vw;
+    align-self: center;
+    padding: 15px;
+    
+}
+
+footer{
+    background-color: var(--third-color);
+    width: 55vw;
+    align-self: center;
+    padding: 15px;
+    height: 4vh;
+}
+
+.bourgeois{
+    max-height: 30vh;
+    max-width: 30vw;
+}
+
+.rubrikfont {
+    font-family: cursive;
+    font-weight: bolder;
+    font-size: 30px;
+}
+
+.vänster-text {
+max-width: 15vw;
+}
+
+.utrymme-text{
+    margin: 10px;
+}

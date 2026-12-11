@@ -1,0 +1,142 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    box-sizing: border-box;
+
+}
+:root {
+    --main-color:rgb(154, 209, 186);
+    --header-color: rgb(145, 181, 179);
+}
+body {
+    background-color: var(--main-color);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+header {
+    padding: 20px;
+    margin-bottom: 20px;
+    background-color: var(--header-color);
+    width: 100vw;
+    border-bottom: 4px rgb(93, 77, 65) solid;
+}
+
+section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 20px;
+}
+
+ul {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    list-style-type: none;
+}
+
+a {
+    text-decoration: none;
+    color: rgb(150, 65, 50);
+    font-weight: bold;
+    padding: 10px;
+    border: 2px transparent solid;
+    border-radius: 5px;
+}
+
+a:hover {
+    text-decoration: underline;
+    background-color: rgb(234, 136, 119);
+}
+
+h2, h1 {
+    border-bottom: 3px rgb(146, 48, 48) solid;
+    margin-bottom: 20px;
+
+}
+
+
+.img1 {
+    box-shadow: 15px 10px 30px;
+    background-color: rgb(59, 87, 87);
+    margin-bottom: 25px;
+}
+
+.our-history {
+    background-color: var(--header-color);
+    padding: 20px;
+    border: groove 8px rgb(194, 142, 142);
+}
+
+.our-history img {
+    margin-bottom: 10px;
+    max-width: 80vw;
+}
+
+footer {
+    background-color: var(--header-color);
+    min-width: 100vw;
+    padding: 10px;
+    text-align: center;
+    border-top: solid 4px rgb(93, 77, 65);
+}
+
+.imgfood {
+    max-width: 300px;
+    min-width: 250px;
+    border-radius: 500px;
+    box-shadow: 5px 5px 5px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+
+}
+
+.section1 div {
+    border: 20px groove rgb(100, 56, 56);
+    text-align: center;
+    margin: 20px;
+    padding: 10px;
+    background-color: var(--header-color);
+    min-width: 450px;
+    max-width: 450px;
+}
+
+.section1 div h3 {
+    font-size: 25px;
+}
+
+.section1 div p {
+    font-size: 20px;
+    background-color: rgb(167, 211, 214);
+    padding: 20px;
+    border: dotted 4px ;
+}
+
+.shutterstock-image {
+    width: 480px;
+    height: 200px;
+    object-fit: cover;
+    margin: 20px;
+    border: 5px solid black;
+    box-shadow: 10px 10px 10px rgba(33, 32, 32, 0.514);
+}
+
+table {
+    border: 10px rgb(231, 220, 220) dashed;
+    box-shadow: 5px 5px 50px rgb(50, 31, 74) ;
+    padding: 55px;
+    border-radius: 1000px;
+}
+.img2 {
+    max-width: 500px;
+    margin: 20px;
+border: 5px black solid;
+}
+th {
+    font-size: 20px;
+    padding-right: 10px;
+    text-align: left;
+}

@@ -1,0 +1,151 @@
+* {
+    font-family: 'Arial Narrow';
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    letter-spacing: 2px;
+}
+
+body {
+    background-color: black;
+}
+
+main{
+    margin-top: 550px;
+    height: auto;
+}
+
+.section1 {
+    background: linear-gradient(rgba(0, 0, 0, 0), black);
+    height: 100px;
+    padding-top: 75px;
+    padding-left: 100px;
+    padding-right: 100px;
+}
+
+.maintext {
+    position: fixed;
+    top: 300px;
+    width: 100vw;
+    text-align: center;
+    font-size: 70px;
+    z-index: -1;
+    font-weight: bolder;
+    left: 0;
+}
+
+.section2 {
+    background-color: black;
+    height: auto;
+    padding-top: 25vw;
+    padding-left: 100px;
+    padding-right: 100px;
+    padding-bottom: 25px;
+}
+
+.titletext {
+    display: flex;
+    flex-direction: column;
+    font-size: 40px;
+    align-items: center;
+    padding-top: 25px;
+    margin-bottom: 25px;
+}
+
+table {
+    margin: 0 auto;
+    text-align: center;
+    border-spacing: 25px 0;
+}
+
+footer {
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+}
+
+header {
+    background-color: rgba(0, 0, 0, 0.75);
+    position: fixed;
+    width: 100vw;
+    height: 110px;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: -550px;
+    z-index: 2;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+    font-size: larger;
+}
+
+a:hover {
+    color: rgb(123, 24, 9);
+}
+
+ul {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    text-decoration: none;
+    list-style: none;
+    padding: 0px;
+    margin: 0px;
+}
+
+li {
+    display: block;
+    font-size: larger;
+}
+
+.logo {
+    position: fixed;
+    width: 100px;
+    margin: 10px 0px 0px -90px;
+    top: 0px;
+    z-index: 3;
+}
+
+h1 {
+    color: white;
+}
+
+h2 {
+    color: white;
+}
+
+h3 {
+    color: white;
+}
+
+p {
+    color: white;
+    font-size: larger;
+}
+
+.hide {
+    display: none;
+}
+
+.paddingtop {
+    padding-top: 25px;
+}
+
+.backgroundimg {
+    width: 100vw;
+    z-index: -2;
+    position: fixed;
+    top: -120px;
+    left: 0px;
+    min-height: 112vh;
+    object-fit: cover;
+    object-position: center top;
+    opacity: 0.6;
+
+}

@@ -1,0 +1,214 @@
+:root {
+    --main-color: rgb(0, 0, 0);
+    --secondary-color: rgb(0, 0, 0);
+    --primary-text-color: rgb(255, 255, 255);
+    --blurry-section-color: rgba(118, 118, 118, 0.426);
+    --footer-background-color: rgb(170, 22, 22);
+}
+
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--main-color);
+    width: 100vw;
+}
+
+main {
+    background-color: var(--main-color);
+}
+
+header {
+    padding: 10px;
+    font-size: 20px;
+}
+
+ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+}
+
+h2 {
+    color: var(--primary-text-color);
+}
+
+li {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: var(--primary-text-color);
+    padding: 10px;
+
+}
+
+p {
+    color: var(--primary-text-color);
+}
+
+.link_home {}
+
+.burger_1 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+.flow {
+    background-image: linear-gradient(to top, var(--blurry-section-color), black);
+    width: 100vw;
+}
+
+.burger_2 {
+    background-color: var(--blurry-section-color);
+    width: 100%;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+
+}
+
+.main_burger {
+    100%
+}
+
+.logo {
+    width: 100px;
+}
+
+footer {
+    background-color: var(--footer-background-color);
+    width: 100%;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+
+a:hover {
+    transition: scale 0.3s ease;
+    scale: 1.2;
+}
+
+.img1 {
+    border-radius: 30px;
+    padding: 10px;
+}
+
+.b1 section {
+    background-color: var(--blurry-section-color);
+    width: 100vw;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+}
+
+div{
+    border-radius: 20px;
+    margin: 10px;
+}
+
+a {
+    position: relative;
+    display: inline-block;
+    z-index: 0;
+}
+
+a::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 0%;
+    background-color: rgb(160, 30, 30);
+    transition: width 0.7s;
+    z-index: -1;
+}
+
+a:hover::after {
+    width: 100%;
+    border-radius: 5px;
+}
+
+.menu img{
+    width: 200px;
+    border-radius: 20px;
+}
+
+div{
+    border-radius: 2px solid;
+    background-color: darkslategray;
+    color: white;
+    font-size: 20px;
+}
+
+h2{
+    font-size: 30px;
+}
+
+.drink_1{
+    color: var(--primary-text-color);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin: 20px;
+    background-color: darkslategrey;
+    border-radius: 20px;
+
+}
+
+.drink_1 img{
+    width:60%;
+}
+
+table{
+    border: 2px solid;
+    margin-bottom: 10px;
+    width: 55%;
+}
+
+.about{
+    background-color: darkslategray;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+}
+
+.about img{
+    margin: 20px;
+}
+
+
+.flag{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 100px;
+}
+
+.flag img{
+    width: 300px;
+}
+
+
+
+
+
+
+

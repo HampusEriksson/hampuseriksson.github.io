@@ -1,0 +1,147 @@
+* {
+    font-family: 'Arial Narrow';
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    letter-spacing: 2px;
+}
+
+body {
+    background-color: black;
+}
+
+main{
+    margin-top: 550px;
+    height: auto;
+}
+
+.section1 {
+    background: linear-gradient(rgba(0, 0, 0, 0), black);
+    height: 100px;
+    padding-top: 75px;
+}
+
+.section1 h2 {
+    position: fixed;
+    top: 300px;
+    width: 100vw;
+    text-align: center;
+    font-size: 70px;
+    z-index: -1;
+}
+
+.section1 p {
+    display: flex;
+    flex-direction: column;
+    margin-left: 100px;
+    font-size: larger;
+}
+
+.bodytext {
+    padding-top: 140px;
+}
+
+.name {
+    margin-top: 10px;
+}
+
+.section2 {
+    background-color: black;
+    height: auto;
+    padding-top: 20vw;
+    padding-bottom: 25px;
+}
+
+.maintext {
+    position: fixed;
+    top: 300px;
+    width: 100vw;
+    text-align: center;
+    font-size: 70px;
+    z-index: -1;
+    font-weight: bolder;
+    left: 0;
+}
+
+.section2 p {
+    display: flex;
+    flex-direction: column;
+    margin-left: 100px;
+    font-size: larger;
+    margin-top: 10px;
+}
+
+footer {
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+}
+
+header {
+    background-color: rgba(0, 0, 0, 0.75);
+    position: fixed;
+    width: 100vw;
+    height: 110px;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: -550px;
+    z-index: 2;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+    font-size: larger;
+}
+
+a:hover {
+    text-decoration: none;
+    color: rgb(123, 24, 9);
+    font-size: larger;
+}
+
+ul {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    text-decoration: none;
+    list-style: none;
+    padding: 0px;
+    margin: 0px;
+}
+
+li {
+    display: block;
+}
+
+.logo {
+    position: fixed;
+    width: 100px;
+    margin: 10px 0px 0px -90px;
+    top: 0px;
+    z-index: 3;
+}
+
+h2 {
+    color: white;
+}
+
+p {
+    color: white;
+}
+
+.backgroundimg {
+    width: 100vw;
+    z-index: -2;
+    position: fixed;
+    top: -120px;
+    left: 0px;
+    min-height: 112vh;
+    object-fit: cover;
+    object-position: center top;
+
+}

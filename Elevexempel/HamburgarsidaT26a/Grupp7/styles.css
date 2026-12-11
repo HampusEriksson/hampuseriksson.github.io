@@ -1,0 +1,296 @@
+:root {
+    --main-color: #0a0c10;
+    --secondary-color: #1a3323b7;
+    --neon-green-color: rgb(0, 255, 0);
+}
+
+
+@font-face {
+    font-family: "Techno";
+    src: url("Orbitron/Orbitron-VariableFont_wght.ttf");
+}
+
+
+* {
+    font-family: "Techno", sans-serif;
+    margin: 0;
+    padding: 0;
+    border-radius: 5px;
+    size: 100vh;
+    size: 100vw;
+
+}
+
+
+a {
+    display: inline-block;
+    text-decoration: none;
+    color: (var(--secondary-color));
+    transition: 0.3s;
+}
+
+a:hover {
+    color: rgb(186, 255, 67);
+    transform: scale(1.1);
+    text-shadow: 1px 1px 5px rgba(0, 255, 0, 0.8);
+
+
+}
+
+body {
+    background-color: var(--main-color);
+    color: rgb(153, 255, 0);
+}
+
+section {
+    background-color: var(--secondary-color);
+}
+
+header {
+    position: sticky;
+    top: 0;
+}
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    gap: 10px;
+    margin: 10px;
+    padding: 10px;
+    list-style-type: none;
+    background-color: var(--secondary-color);
+    box-shadow: 0 0 5px 2px var(--neon-green-color);
+
+
+
+}
+
+
+.logo {
+    height: 25vh;
+    width: 25vw;
+    min-width: 300px;
+    min-height: auto;
+
+
+}
+
+.hide {
+    font-size: 0px;
+}
+
+.top1 {
+    display: flex;
+    flex-direction: column;
+    padding: 5px;
+    margin: 20px;
+    align-items: center;
+    box-shadow: 0 0 5px 2px var(--neon-green-color);
+background-image: url(https://img.magnific.com/free-photo/abstract-green-background-from-brilliant-mosaic-pattern-generative-ai_169016-30206.jpg);
+background-size: cover;       
+ background-position: center;
+}
+
+.welcome {
+    text-shadow: 1px 1px 5px rgba(0, 255, 0, 0.8)
+}
+
+h2 {
+    font-style: oblique;
+    text-shadow: 1px 1px 5px rgba(0, 255, 0, 0.8)
+}
+
+.history {
+    display: grid;
+    grid-template-columns: 4fr 5fr;
+    grid-template-rows: auto 4fr;
+    gap: 20px;
+    padding: 10px;
+    margin: 20px;
+    box-shadow: 0 0 5px 2px var(--neon-green-color);
+}
+
+.history h2 {
+    grid-column: 1/2;
+    grid-row: 1/2;
+}
+
+.history img {
+
+    grid-column: 2/3;
+    grid-row: 2/3;
+    width: 100%;
+
+
+}
+
+.history p {
+    grid-column: 1/2;
+    grid-row: 2/3;
+}
+
+footer {
+    background-color: var(--secondary-color);
+    padding: 5px;
+    margin: 20px;
+    box-shadow: 0 0 5px 2px var(--neon-green-color);
+
+}
+
+.about {
+    padding: 10px;
+    margin: 20px;
+    box-shadow: 0 0 5px 2px var(--neon-green-color);
+
+}
+
+
+.burgers {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 20px;
+    padding: 10px;
+    margin: 20px;
+    box-shadow: 0 0 5px 2px var(--neon-green-color);
+
+
+}
+
+.burgers h2 {
+    width: 100%;
+}
+
+.burgers div {
+    width: 250px;
+}
+
+.burgers img {
+    width: 100%;
+    height: auto;
+}
+
+.sidedishes {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 20px;
+    padding: 10px;
+    margin: 20px;
+    box-shadow: 0 0 5px 2px var(--neon-green-color);
+
+}
+
+.sidedishes h2 {
+    width: 100%;
+}
+
+.sidedishes div {
+    width: 250px;
+}
+
+.sidedishes img {
+    width: 100%;
+    height: auto;
+}
+
+.colddrinks {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 10px;
+    padding-right: 15vw;
+    margin: 20px;
+    box-shadow: 0 0 5px 2px var(--neon-green-color);
+
+
+}
+
+
+.colddrinks h1 {
+    width: 100%;
+}
+
+
+.colddrinks img {
+    width: 50%;
+    height: auto;
+}
+
+.hotdrinks {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 10px;
+    padding-right: 15vw;
+    margin: 20px;
+    box-shadow: 0 0 5px 2px var(--neon-green-color);
+
+}
+
+.hotdrinks h1 {
+    width: 100%;
+}
+
+.sidedishes div {
+    width: 250px;
+}
+
+.hotdrinks img {
+    width: 50%;
+    height: auto;
+}
+
+.colddrinks th,
+.colddrinks td,
+.hotdrinks th,
+.hotdrinks td {
+    font-size: clamp(0.9rem, 1.5vw, 1.4rem);
+    padding: 4px 30px 4px 0;
+}
+
+
+.locations {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 20px;
+
+
+
+}
+
+.sweden {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    margin: 20px;
+    box-shadow: 0 0 5px 2px var(--neon-green-color);
+
+}
+
+.poop {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    margin: 20px;
+    box-shadow: 0 0 5px 2px var(--neon-green-color);
+
+}
+
+
+
+
+.locations img {
+    width: 25%;
+    height: auto;
+}
+
+.locations section {
+    width: 100%;
+}

@@ -1,0 +1,300 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: rgb(250, 246, 240);
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+
+.denna {
+  text-decoration: underline;
+  color: rgb(242, 166, 52)
+}
+
+
+nav a {
+  text-decoration: none;
+  color: rgb(35, 35, 95);
+  font-weight: bold;
+  font-style: italic;
+  font-size: 17px;
+  transition: color 0.2s;
+}
+
+.andrabilden {
+  width: 40vw;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 60px;
+  background-color: white;
+  list-style: none;
+  gap: 5vw;
+  position: fixed;
+  z-index: 2;
+
+}
+
+li {
+  color: black;
+}
+
+nav ul li:hover {
+  background-color: rgb(238, 230, 230);
+}
+
+.sista {
+
+  width: 108px;
+
+}
+
+nav li {
+  width: 80px;
+  justify-content: center;
+  justify-items: center;
+  height: 60px;
+  align-content: center;
+  padding: 15px;
+
+}
+
+
+.imgetta {
+  height: 47px;
+  align-items: top;
+  align-self: top;
+  align-content: center;
+  margin-top: -8px;
+  width: 50px;
+}
+
+.sverige {
+  background: linear-gradient(to right, rgb(79, 139, 230), rgb(41, 41, 112));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-weight: bold;
+  font-size: 55px;
+  padding: 30px;
+  margin-top: -50px;
+  justify-self: center;
+  animation: burg 1.5s ease-out, forwards;
+
+}
+
+.danmark {
+  background: linear-gradient(to right, rgb(255, 57, 57), rgb(70, 60, 60));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-weight: bold;
+  font-size: 50px;
+  padding: 30px;
+  animation: burg 1.2s ease-out, forwards;
+  animation-timeline: view();
+  animation-range: entry 0% cover 45%;
+
+}
+
+.sverigebild {
+  width: 60vw;
+  border: 2px white solid;
+  border-radius: 15px;
+  animation: burg 1.2s ease-out, forwards;
+
+
+}
+
+
+
+.danmarkbild {
+  width: 60vw;
+  border: 2px white solid;
+  border-radius: 15px;
+  animation: burg 1.2s ease-out, forwards;
+  animation-timeline: view();
+  animation-range: entry 0% cover 35%;
+
+}
+
+main {
+  display: flex;
+  justify-content: center;
+  width: 100vw;
+  flex-grow: 1;
+  gap: 150px;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+section {
+  gap: 15px;
+  justify-content: center;
+  text-align: center;
+}
+
+main ul {
+  list-style-type: none;
+  display: flex;
+  gap: 15px;
+  justify-content: space-around;
+  padding: 15px;
+  font-size: 27px;
+  padding: 10px;
+  margin-top: 27px;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif
+}
+
+li {
+  list-style-type: none;
+  font-size: larger;
+}
+
+footer {
+  background-color: rgba(0, 0, 0);
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+  font-size: 14px;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  height: 10vh;
+  align-items: center;
+  color: white
+}
+
+
+main::before {
+  content: "";
+  width: 50vw;
+  background-color: aquamarine;
+}
+
+.sverigebild {
+  position: abs;
+}
+
+@keyframes burg {
+
+  0% {
+    opacity: 0;
+    transform: translateY(1750px);
+    transform: scale(0.01) rotate(3deg);
+    filter: blur(10px);
+
+  }
+
+  70% {
+    filter: blur(3px);
+
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1) rotate(0deg);
+    filter: blur(0);
+
+
+  }
+
+}
+
+.img2 {
+  position: relative;
+  display: inline-block;
+}
+
+.img2 img {
+  display: block;
+  border-radius: 15px;
+}
+
+.img2::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url(sweden.webp);
+  background-size: cover;
+  filter: blur(25px) saturate(1.5);
+  z-index: -1;
+  transform: scale(1.05);
+
+  opacity: 0;
+  animation: fadeinglow 1s ease-out 1s forwards;
+}
+
+@keyframes fadeinglow {
+  to {
+    opacity: 1;
+  }
+}
+
+.img3 {
+  position: relative;
+  display: inline-block;
+}
+
+.img3 img {
+  display: block;
+  border-radius: 15px;
+}
+
+.img3::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url(danmark.avif);
+  background-size: cover;
+  filter: blur(25px) saturate(1.5);
+  z-index: -1;
+  transform: scale(1.05);
+  opacity: 0;
+  animation: fadeinglow 1s ease-out 1s forwards;
+
+}
+
+@keyframes fadeinglow {
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes burg {
+
+  0% {
+    opacity: 0;
+    transform: translateY(1750px);
+    transform: scale(0.01) rotate(3deg);
+    filter: blur(10px);
+
+  }
+
+  70% {
+    filter: blur(3px);
+
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1) rotate(0deg);
+    filter: blur(0);
+
+
+  }
+
+}

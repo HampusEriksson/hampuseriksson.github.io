@@ -1,0 +1,468 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: rgb(250, 246, 240);
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+
+.denna{
+  text-decoration: underline;
+  color:  rgb(242, 166, 52)
+}
+
+
+@keyframes färg {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+nav a {
+  text-decoration: none;
+  color: rgb(35, 35, 95);
+  font-weight: bold;
+  font-style: italic;
+  font-size: 17px;
+  transition: color 0.2s;
+}
+
+.andrabilden {
+  width: 40vw;
+  justify-self: right;
+  border-radius: 45px;
+
+}
+
+.sista {
+  width: 108px;
+}
+
+ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 60px;
+  background-color: white;
+  list-style: none;
+  gap: 5vw;
+  position: fixed;
+  z-index: 100;
+
+}
+
+nav ul li:hover {
+  background-color: rgb(238, 230, 230);
+
+}
+
+nav li {
+  width: 80px;
+  justify-content: center;
+  justify-items: center;
+  height: 60px;
+  align-content: center;
+  padding: 15px;
+
+}
+
+main {
+  flex-grow: 1;
+  margin-top: 80px;
+  max-width: 1100px;
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 20px;
+  animation: burg 1s ease-out forwards;
+}
+
+.imgetta {
+  height: 47px;
+  align-items: top;
+  align-self: top;
+  align-content: center;
+  margin-top: -8px;
+  width: 50px;
+}
+
+.colddrinks {
+  display: flex;
+  flex-direction: row;
+  padding: 10px;
+  justify-content: space-around;
+  flex-direction: row-reverse;
+  align-items: center;
+
+}
+
+.colddrinksbild {
+  width: 40vw;
+  justify-self: right;
+  border-radius: 45px;
+
+
+}
+
+@keyframes rgbSkifte {
+  0% {
+    filter: hue-rotate(0deg);
+  }
+
+  100% {
+    filter: hue-rotate(360deg);
+  }
+}
+
+
+
+
+@keyframes ljusblank {
+  from {
+    -webkit-mask-position: 150%;
+  }
+
+  to {
+    -webkit-mask-position: -50%;
+  }
+}
+
+
+
+
+@keyframes svava {
+  0% {
+    transform: perspective(600px) rotateX(4deg) rotateY(-6deg) translateY(0);
+    box-shadow: 10px 15px 25px rgba(0, 0, 0, 0.25);
+  }
+
+  100% {
+    transform: perspective(600px) rotateX(-4deg) rotateY(6deg) translateY(-15px);
+    box-shadow: -10px 30px 35px rgba(0, 0, 0, 0.15);
+  }
+}
+
+.knapp {
+
+   padding: 10px;
+  color: white;
+  border-radius: 5px;
+  position: relative;
+  z-index: 50;
+  cursor: pointer;
+  display: flex;
+  justify-self: right;
+  height: 40px;
+  width: 88px;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  font-size: 21px;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  font-weight: 900;
+  margin-top: -5px;
+
+
+
+  animation: blinka 2s infinite alternate;
+}
+
+.nej:hover {
+  background-color: transparent !important;
+}
+
+
+
+.knapp:active {
+  background-color: #ff0055;
+  animation: färg 3s ease infinite;
+
+}
+
+.knapp::after {
+  content: "Tryck!!";
+}
+
+body:has(.dold:checked) .knapp::after {
+  content: "Stäng av!";
+  padding: -2px;
+}
+
+.dold {
+  display: none;
+}
+
+body:has(.dold:checked) {
+  animation: färg 2s ease infinite;
+  background: linear-gradient(-45deg, #e7a38f, #efa5c1, #92d4ec, #91c6ba);
+  background-size: 400% 400%;
+}
+
+body:has(.dold:checked) .andrabilden {
+  animation: svava 0.2s ease-in-out infinite alternate, ljusblank 2s infinite, rgbSkifte 5s linear infinite, flyttahöger 0.5s linear infinite;
+}
+
+body:has(.dold:checked) .colddrinksbild {
+  animation: svava 0.2s ease-in-out infinite alternate, ljusblank 2s infinite, rgbSkifte 5s linear infinite, flyttahöger 0.5s linear infinite;
+}
+
+body:has(.dold:checked) .andra {
+  animation: text 1.6s cubic-bezier(0.25, 1, 0.5, 1) forwards, svava 0.2s ease-in-out infinite alternate, färg 3s ease infinite;
+  background: linear-gradient(-45deg, #60a671, #f5d539, #828aff, #f9920a);
+  background-size: 400% 400%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+body:has(.dold:checked) .första {
+  animation: text 1.6s cubic-bezier(0.25, 1, 0.5, 1) forwards, svava 0.2s ease-in-out infinite alternate, färg 3s ease infinite;
+  background: linear-gradient(-45deg, #60a671, #f5d539, #828aff, #f9920a);
+  background-size: 400% 400%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+body:has(.dold:checked) table {
+  animation: text 1.6s cubic-bezier(0.25, 1, 0.5, 1) forwards, svava 0.2s ease-in-out infinite alternate, färg 3s ease infinite,  flyttavänster 0.5s linear infinite;
+  background: linear-gradient(-45deg, #60a671, #f5d539, #828aff, #f9920a);
+  background-size: 400% 400%;
+  animation-delay: 0.2s;
+}
+
+body:has(.dold:checked) .knapp {
+  animation: svava 0.2s ease-in-out infinite alternate, ljusblank 2s infinite, rgbSkifte 5s linear infinite, färg 2s ease infinite, snurra 2s linear infinite ;
+  background: linear-gradient(-45deg, #60a671, #f5d539, #828aff, #f9920a);
+  background-size: 400% 400%;
+
+}
+
+
+
+table {
+  border: 4px solid rgb(0, 0, 0);
+  padding: 47px;
+  width: 300px;
+  height: 350px;
+  align-items: center;
+  border-radius: 37px;
+  color: black;
+
+
+}
+
+th,
+td {
+  padding: 5px;
+  font-size: 23px;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  color: black;
+}
+
+.hotdrinks {
+  display: flex;
+  flex-direction: row;
+  padding: 10px;
+  justify-content: space-around;
+  flex-direction: row-reverse;
+  align-items: center;
+}
+
+
+
+main img {
+  border: 1px solid white;
+
+
+}
+
+
+.andra {
+  justify-content: center;
+  text-align: center;
+  padding-bottom: 20px;
+  font-size: 86px;
+  margin-top: 105px;
+  margin-bottom: 60px;
+
+  background: linear-gradient(to right, rgb(242, 166, 52), rgb(233, 26, 26));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-weight: 800;
+
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif, ;
+  font-family: 'Arial Rounded MT Bold', 'Helvetica Rounded', Arial, sans-serif;
+
+
+
+
+}
+
+
+.första {
+  justify-content: center;
+  text-align: center;
+  padding-bottom: 20px;
+  font-size: 86px;
+  margin-top: 60px;
+  margin-bottom: 60px;
+
+  background: linear-gradient(to right, rgb(242, 166, 52), rgb(233, 26, 26));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-weight: 800;
+
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif, ;
+  font-family: 'Arial Rounded MT Bold', 'Helvetica Rounded', Arial, sans-serif;
+  border: none;
+
+
+}
+
+
+
+footer {
+  background-color: rgb(0, 0, 0);
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+  font-size: 14px;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  height: 10vh;
+  align-items: center;
+  color: white;
+}
+
+
+@keyframes blinka {
+  0% {
+    background-color: #ff0055;
+
+  }
+
+  20% {
+    background-color: #007bff;
+  }
+
+  40% {
+    background-color: #ff0055;
+  }
+
+  60% {
+    background-color: #007bff;
+
+  }
+
+  80% {
+    background-color: #ff0055;
+  }
+
+  100% {
+    background-color: #007bff;
+  }
+}
+
+@keyframes burg {
+
+  0% {
+    opacity: 0;
+    transform: translateY(1750px);
+    transform: scale(0.01) rotate(5deg);
+    filter: blur(10px);
+
+  }
+
+  70% {
+    filter: blur(3px);
+
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1) rotate(0deg);
+    filter: blur(0);
+
+
+  }
+
+}
+
+@keyframes flyttahöger {
+
+  0% {
+  
+    transform: translateX(0);
+    transform:  rotate(5deg);
+    
+
+  }
+
+  70% {
+    transform: translateX(170px) rotate(-5deg)
+  }
+
+  100% {
+
+    transform: translateX(0) rotate(5deg);
+   
+
+
+  }
+
+}
+
+@keyframes flyttavänster {
+
+  0% {
+  
+    transform: translateX(0);
+    transform:  rotate(-5deg);
+    
+
+  }
+
+  70% {
+    transform: translateX(-170px) rotate(5deg)
+  }
+
+  100% {
+
+    transform: translateX(0) rotate(-5deg);
+   
+
+
+  }
+
+}
+
+@keyframes snurra {
+  from {
+    transform: rotate(0deg) ;
+
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
